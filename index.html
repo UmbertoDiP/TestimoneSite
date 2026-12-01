@@ -131,14 +131,16 @@
 
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; gap: 30px; padding-top: 40px; }
-      .phone { order: -1; }
+      /* Su mobile prima il messaggio, poi il prodotto: il titolo non deve finire sotto il fold. */
+      .phone { order: initial; width: min(260px, 68vw); }
       .g4 { grid-template-columns: repeat(2, 1fr); }
       .nav-links { display: none; }
     }
     @media (max-width: 560px) {
       .g4, .g2, .shots { grid-template-columns: 1fr; }
       .promo { grid-template-columns: 1fr; }
-      .hero { padding-top: 28px; }
+      .hero { padding-top: 24px; }
+      h1 { font-size: 34px; }
     }
   </style>
 </head>
