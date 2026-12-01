@@ -167,3 +167,8 @@
       section { padding: 56px 0; }
     }
   
+/* Rifiniture WCAG 2.5.5 e aspect-ratio (2026-12-02) */
+.lang button { min-width: 44px; min-height: 44px; padding: 0 12px; }
+.nav-links a { display: inline-flex; align-items: center; min-height: 44px; }
+footer .foot a { display: inline-block; padding-block: 12px; }
+.phone img, .shots img { aspect-ratio: 1080 / 2392; height: auto; }
