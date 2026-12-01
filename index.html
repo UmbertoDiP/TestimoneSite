@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shift Recorder — registra il turno, porta la prova</title>
+  <meta name="description" content="App Android gratuita e open source per registrare le chiamate del turno di lavoro con hash SHA-256, PIN e export ZIP/CSV." />
+  <meta property="og:title" content="Shift Recorder — registra il turno, porta la prova" />
+  <meta property="og:description" content="Registrazione del turno su Android con doppio motore audio, PIN nel Keystore e hash forense SHA-256." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/screenshot-home.png" />
+  <meta name="theme-color" content="#0B0F14" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0F14'/%3E%3Cpath d='M32 14a5 5 0 0 0-5 5v12a5 5 0 0 0 10 0V19a5 5 0 0 0-5-5z' fill='%2334D399'/%3E%3Cpath d='M22 31a10 10 0 0 0 20 0h-3.4a6.6 6.6 0 0 1-13.2 0z' fill='%2334D399'/%3E%3Crect x='14' y='46' width='36' height='3.5' rx='1.75' fill='%23E5E7EB'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --bg-soft: #111827;
+      --card: #151d29;
+      --line: #243041;
+      --text: #e5e7eb;
+      --muted: #9aa7b8;
+      --green: #34d399;
+      --green-ink: #06281c;
+      --blue: #60a5fa;
+      --radius: 18px;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: radial-gradient(1200px 600px at 70% -10%, #123b2d 0%, transparent 60%), var(--bg);
+      color: var(--text);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Inter, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    .wrap { width: min(var(--max), 100% - 40px); margin-inline: auto; }
+
+    /* Nav */
+    header.nav {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner { display: flex; align-items: center; gap: 20px; height: 64px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; }
+    .brand svg { width: 26px; height: 26px; flex: none; }
+    .nav-links { display: flex; gap: 18px; margin-left: auto; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; }
+    .nav-links a:hover { color: var(--text); }
+    .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+    .lang button { background: none; border: 0; color: var(--muted); padding: 6px 10px; font: inherit; font-size: 12px; cursor: pointer; }
+    .lang button[aria-pressed="true"] { background: var(--green); color: var(--green-ink); font-weight: 700; }
+    .nav-cta { white-space: nowrap; }
+
+    /* Buttons */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 12px; font-weight: 650; text-decoration: none; border: 1px solid transparent; transition: transform .15s ease, background .15s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--green); color: var(--green-ink); }
+    .btn-ghost { border-color: var(--line); color: var(--text); background: transparent; }
+    .btn-sm { min-height: 40px; padding: 0 14px; font-size: 14px; }
+
+    /* Hero */
+    .hero { padding: 64px 0 40px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 13px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(52,211,153,.15); }
+    h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.03em; margin: 18px 0 14px; }
+    .lead { color: var(--muted); font-size: 18px; max-width: 54ch; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 14px; }
+    .micro { color: var(--muted); font-size: 13px; }
+    .phone {
+      justify-self: center; width: min(320px, 80vw); border-radius: 36px; padding: 12px;
+      background: linear-gradient(160deg, #1c2634, #0c1118); border: 1px solid var(--line);
+      box-shadow: 0 30px 80px rgba(0,0,0,.55);
+    }
+    .phone img { border-radius: 26px; }
+
+    /* Trust */
+    .trust { border-block: 1px solid var(--line); padding: 18px 0; }
+    .trust ul { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: 14px; }
+    .trust li { display: flex; align-items: center; gap: 8px; }
+    .trust svg { width: 16px; height: 16px; color: var(--green); }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    .kicker { color: var(--green); font-weight: 700; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+    h2 { font-size: clamp(26px, 3.2vw, 36px); letter-spacing: -0.02em; margin: 8px 0 10px; }
+    .section-lead { color: var(--muted); max-width: 62ch; margin: 0 0 26px; }
+    .grid { display: grid; gap: 16px; }
+    .g2 { grid-template-columns: repeat(2, 1fr); }
+    .g4 { grid-template-columns: repeat(4, 1fr); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+    .card h3 { margin: 0 0 8px; font-size: 18px; letter-spacing: -0.01em; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    .icon { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; background: rgba(52,211,153,.12); color: var(--green); margin-bottom: 14px; }
+    .icon svg { width: 22px; height: 22px; }
+
+    .steps { counter-reset: step; }
+    .step { display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .step:last-child { border-bottom: 0; }
+    .step .n { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--bg-soft); border: 1px solid var(--line); color: var(--green); font-weight: 800; }
+    .step h3 { margin: 0 0 4px; font-size: 17px; }
+    .step p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .shots figure { margin: 0; }
+    .shots img { border-radius: var(--radius); border: 1px solid var(--line); }
+    .shots figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; }
+
+    /* Promo banner */
+    .promo { margin: 8px 0 0; padding: 22px; border-radius: var(--radius); display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 18px;
+      background: linear-gradient(135deg, rgba(52,211,153,.14), rgba(96,165,250,.12)); border: 1px solid rgba(52,211,153,.35); }
+    .promo .tag { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--green); font-weight: 800; }
+    .promo h3 { margin: 6px 0 6px; font-size: 22px; letter-spacing: -0.01em; }
+    .promo p { margin: 0; color: var(--muted); font-size: 15px; max-width: 60ch; }
+
+    /* FAQ */
+    details { border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; background: var(--bg-soft); }
+    details + details { margin-top: 10px; }
+    summary { cursor: pointer; font-weight: 650; }
+    details p { color: var(--muted); margin: 10px 0 0; }
+
+    /* Footer */
+    footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
+    .foot { display: flex; flex-wrap: wrap; gap: 18px; justify-content: space-between; align-items: center; }
+    .foot a { color: var(--muted); }
+    .fine { margin-top: 14px; font-size: 12px; line-height: 1.5; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; gap: 30px; padding-top: 40px; }
+      .phone { order: -1; }
+      .g4 { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 560px) {
+      .g4, .g2, .shots { grid-template-columns: 1fr; }
+      .promo { grid-template-columns: 1fr; }
+      .hero { padding-top: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Shift Recorder">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#0B0F14"/>
+        <path d="M32 14a5 5 0 0 0-5 5v12a5 5 0 0 0 10 0V19a5 5 0 0 0-5-5z" fill="#34D399"/>
+        <path d="M22 31a10 10 0 0 0 20 0h-3.4a6.6 6.6 0 0 1-13.2 0z" fill="#34D399"/>
+        <rect x="14" y="46" width="36" height="3.5" rx="1.75" fill="#E5E7EB"/>
+      </svg>
+      Shift Recorder
+    </a>
+    <nav class="nav-links" aria-label="Sezioni">
+      <a href="#funzioni" data-it="Funzioni" data-en="Features">Funzioni</a>
+      <a href="#come" data-it="Come funziona" data-en="How it works">Come funziona</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Lingua">
+      <button type="button" data-lang="it" aria-pressed="true">IT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-primary btn-sm nav-cta" href="https://github.com/UmbertoDiP/ShiftRecorder/releases/latest"
+       data-it="Scarica" data-en="Download">Scarica</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <span class="badge"><span class="dot"></span>
+        <span data-it="Gratis · Open source · Android 12+" data-en="Free · Open source · Android 12+">Gratis · Open source · Android 12+</span>
+      </span>
+      <h1 data-it="Registra il turno. Porta la prova."
+          data-en="Record your shift. Keep the proof.">Registra il turno. Porta la prova.</h1>
+      <p class="lead"
+         data-it="Shift Recorder registra le chiamate del tuo turno di lavoro su Android e le sigilla con un hash SHA-256. Funziona subito; con Shizuku cattura anche lo stream interno della chiamata."
+         data-en="Shift Recorder records your work-shift calls on Android and seals each file with a SHA-256 hash. Works right away; with Shizuku it also captures the in-call audio stream.">
+        Shift Recorder registra le chiamate del tuo turno di lavoro su Android e le sigilla con un hash SHA-256. Funziona subito; con Shizuku cattura anche lo stream interno della chiamata.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/UmbertoDiP/ShiftRecorder/releases/latest"
+           data-it="Scarica l'APK" data-en="Download the APK">Scarica l'APK</a>
+        <a class="btn btn-ghost" href="https://github.com/UmbertoDiP/ShiftRecorder" target="_blank" rel="noopener"
+           data-it="Codice su GitHub" data-en="Source on GitHub">Codice su GitHub</a>
+      </div>
+      <p class="micro"
+         data-it="APK firmato · aggiornamenti automatici con Obtainium · nessun account richiesto"
+         data-en="Signed APK · automatic updates with Obtainium · no account required">
+        APK firmato · aggiornamenti automatici con Obtainium · nessun account richiesto
+      </p>
+    </div>
+    <div class="phone">
+      <img src="assets/screenshot-home.png" width="1080" height="2392" alt="Shift Recorder su Android: PIN del turno e avvio registrazione" loading="eager" />
+    </div>
+  </div>
+
+  <div class="trust">
+    <div class="wrap">
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M4 9h16M6 15h12"/></svg>
+          <span data-it="Doppio motore audio" data-en="Dual audio engine">Doppio motore audio</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          <span data-it="Hash forense SHA-256" data-en="SHA-256 forensic hash">Hash forense SHA-256</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <span data-it="PIN nel Keystore" data-en="PIN in the Keystore">PIN nel Keystore</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          <span data-it="Export ZIP, CSV e JSON" data-en="ZIP, CSV and JSON export">Export ZIP, CSV e JSON</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="funzioni">
+    <div class="wrap">
+      <p class="kicker" data-it="Funzioni" data-en="Features">Funzioni</p>
+      <h2 data-it="Quello che serve a un turno, senza fronzoli"
+          data-en="What a shift needs, nothing more">Quello che serve a un turno, senza fronzoli</h2>
+      <p class="section-lead"
+         data-it="Nessun cloud obbligatorio, nessun account: i file restano sul telefono finché decidi tu di esportarli."
+         data-en="No mandatory cloud, no account: files stay on your phone until you decide to export them.">
+        Nessun cloud obbligatorio, nessun account: i file restano sul telefono finché decidi tu di esportarli.
+      </p>
+
+      <div class="grid g4">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 0 1 16 0"/><path d="M4 12v5a2 2 0 0 0 2 2h2v-7H6"/><path d="M20 12v5a2 2 0 0 1-2 2h-2v-7h2"/></svg></div>
+          <h3 data-it="Doppio motore" data-en="Dual engine">Doppio motore</h3>
+          <p data-it="Standalone con microfono non processato; Enhanced con Shizuku (UID 2000) per lo stream della chiamata. Se Shizuku cade, si continua senza interrompere il turno."
+             data-en="Standalone with unprocessed mic; Enhanced with Shizuku (UID 2000) for the call stream. If Shizuku drops, recording continues without interrupting the shift.">
+            Standalone con microfono non processato; Enhanced con Shizuku (UID 2000) per lo stream della chiamata. Se Shizuku cade, si continua senza interrompere il turno.
+          </p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3 data-it="Prova verificabile" data-en="Verifiable proof">Prova verificabile</h3>
+          <p data-it="Ogni file ha il suo SHA-256 calcolato sul contenuto consegnato, salvato nel database e nel manifest dell'export."
+             data-en="Every file gets its SHA-256 computed on the delivered content, stored in the database and in the export manifest.">
+            Ogni file ha il suo SHA-256 calcolato sul contenuto consegnato, salvato nel database e nel manifest dell'export.
+          </p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1.6"/></svg></div>
+          <h3 data-it="Turno protetto" data-en="Protected shift">Turno protetto</h3>
+          <p data-it="PIN verificato con HMAC nel Keystore Android, sblocco a tempo. Scegli chi registrare: contatti WhatsApp, rubrica o numero manuale."
+             data-en="PIN verified with an HMAC key in the Android Keystore, time-limited unlock. Choose who to record: WhatsApp contacts, address book or a manual number.">
+            PIN verificato con HMAC nel Keystore Android, sblocco a tempo. Scegli chi registrare: contatti WhatsApp, rubrica o numero manuale.
+          </p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></div>
+          <h3 data-it="Export completo" data-en="Full export">Export completo</h3>
+          <p data-it="Un archivio ZIP con CSV, JSON, manifest degli hash e tutti gli audio. Pronto per il foglio di calcolo o per l'archivio."
+             data-en="A ZIP with CSV, JSON, hash manifest and all audio files. Ready for spreadsheets or archiving.">
+            Un archivio ZIP con CSV, JSON, manifest degli hash e tutti gli audio. Pronto per il foglio di calcolo o per l'archivio.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="come">
+    <div class="wrap grid g2" style="align-items:start">
+      <div>
+        <p class="kicker" data-it="Come funziona" data-en="How it works">Come funziona</p>
+        <h2 data-it="Tre passi, poi pensa al lavoro"
+            data-en="Three steps, then focus on work">Tre passi, poi pensa al lavoro</h2>
+        <div class="steps">
+          <div class="step">
+            <div class="n">1</div>
+            <div>
+              <h3 data-it="Imposta il PIN e avvia il turno" data-en="Set the PIN and start the shift">Imposta il PIN e avvia il turno</h3>
+              <p data-it="Il servizio in primo piano tiene vivo il turno; il PIN vive solo nel Keystore."
+                 data-en="A foreground service keeps the shift alive; the PIN lives only in the Keystore.">
+                Il servizio in primo piano tiene vivo il turno; il PIN vive solo nel Keystore.
+              </p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n">2</div>
+            <div>
+              <h3 data-it="Scegli chi registrare" data-en="Choose who to record">Scegli chi registrare</h3>
+              <p data-it="Importa i contatti WhatsApp, prendi dalla rubrica o aggiungi un numero. Puoi includere anche chi non è in rubrica."
+                 data-en="Import WhatsApp contacts, pick from the address book or add a number. You can also include unknown callers.">
+                Importa i contatti WhatsApp, prendi dalla rubrica o aggiungi un numero. Puoi includere anche chi non è in rubrica.
+              </p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n">3</div>
+            <div>
+              <h3 data-it="Esporta e conserva l'hash" data-en="Export and keep the hash">Esporta e conserva l'hash</h3>
+              <p data-it="A fine turno scarichi lo ZIP con gli audio e il manifest: la prova viaggia con il file."
+                 data-en="At the end of the shift you download the ZIP with audio and manifest: the proof travels with the file.">
+                A fine turno scarichi lo ZIP con gli audio e il manifest: la prova viaggia con il file.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="shots">
+        <figure>
+          <img src="assets/screenshot-pin.png" width="1080" height="2392" alt="Schermata PIN di Shift Recorder" loading="lazy" />
+          <figcaption data-it="PIN del turno, protetto dal Keystore" data-en="Shift PIN, protected by the Keystore">PIN del turno, protetto dal Keystore</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/screenshot-home.png" width="1080" height="2392" alt="Dashboard di Shift Recorder" loading="lazy" />
+          <figcaption data-it="Dashboard: motore, contatti e registrazioni" data-en="Dashboard: engine, contacts and recordings">Dashboard: motore, contatti e registrazioni</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Altri prodotti">
+    <div class="wrap">
+      <div class="promo">
+        <div>
+          <p class="tag" data-it="Dai creatori di Shift Recorder" data-en="From the makers of Shift Recorder">Dai creatori di Shift Recorder</p>
+          <h3 data-it="Il CV che passa gli ATS: ClearCvApp" data-en="The CV that gets past ATS: ClearCvApp">Il CV che passa gli ATS: ClearCvApp</h3>
+          <p data-it="Crea, adatta e verifica il tuo CV contro i sistemi automatici di selezione. Provalo gratis."
+             data-en="Build, tailor and test your CV against automated screening systems. Try it free.">
+            Crea, adatta e verifica il tuo CV contro i sistemi automatici di selezione. Provalo gratis.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="https://clearcvapp.com" target="_blank" rel="noopener"
+           data-it="Vai a ClearCvApp" data-en="Open ClearCvApp">Vai a ClearCvApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2 data-it="Domande frequenti" data-en="Frequently asked questions">Domande frequenti</h2>
+      <details>
+        <summary data-it="Serve il root o Shizuku?" data-en="Do I need root or Shizuku?">Serve il root o Shizuku?</summary>
+        <p data-it="No. L'app funziona subito in modalità Standalone. Shizuku è opzionale: se è installato e autorizzato, l'app usa il processo shell per catturare lo stream interno della chiamata."
+           data-en="No. The app works immediately in Standalone mode. Shizuku is optional: if installed and authorised, the app uses the shell process to capture the in-call audio stream.">
+          No. L'app funziona subito in modalità Standalone. Shizuku è opzionale: se è installato e autorizzato, l'app usa il processo shell per catturare lo stream interno della chiamata.
+        </p>
+      </details>
+      <details>
+        <summary data-it="Come si aggiorna l'app?" data-en="How does the app update?">Come si aggiorna l'app?</summary>
+        <p data-it="Con Obtainium: aggiungi l'URL del repository GitHub e ricevi le nuove versioni firmate direttamente dalle release. Nessun Play Store."
+           data-en="With Obtainium: add the GitHub repository URL and get new signed versions straight from the releases. No Play Store.">
+          Con Obtainium: aggiungi l'URL del repository GitHub e ricevi le nuove versioni firmate direttamente dalle release. Nessun Play Store.
+        </p>
+      </details>
+      <details>
+        <summary data-it="È legale registrare le chiamate?" data-en="Is call recording legal?">È legale registrare le chiamate?</summary>
+        <p data-it="Dipende dal Paese: in molti ordinamenti serve il consenso di tutte le parti. Shift Recorder non aggira nulla e non nasconde la registrazione; verifica le regole che ti riguardano."
+           data-en="It depends on the country: many jurisdictions require all-party consent. Shift Recorder does not bypass anything or hide the recording; check the rules that apply to you.">
+          Dipende dal Paese: in molti ordinamenti serve il consenso di tutte le parti. Shift Recorder non aggira nulla e non nasconde la registrazione; verifica le regole che ti riguardano.
+        </p>
+      </details>
+      <details>
+        <summary data-it="Dove finiscono le registrazioni?" data-en="Where do recordings go?">Dove finiscono le registrazioni?</summary>
+        <p data-it="Nello spazio privato dell'app sul telefono. Escono solo quando esporti lo ZIP e decidi tu dove salvarlo o condividerlo."
+           data-en="In the app's private storage on your phone. They leave only when you export the ZIP and decide where to save or share it.">
+          Nello spazio privato dell'app sul telefono. Escono solo quando esporti lo ZIP e decidi tu dove salvarlo o condividerlo.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap promote">
+      <div class="promo">
+        <div>
+          <p class="tag" data-it="Pronto in un minuto" data-en="Ready in a minute">Pronto in un minuto</p>
+          <h3 data-it="Scarica l'APK e prova il primo turno" data-en="Download the APK and try your first shift">Scarica l'APK e prova il primo turno</h3>
+          <p data-it="Gratis, open source, senza account. Aggiornamenti automatici con Obtainium."
+             data-en="Free, open source, no account. Automatic updates with Obtainium.">
+            Gratis, open source, senza account. Aggiornamenti automatici con Obtainium.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/UmbertoDiP/ShiftRecorder/releases/latest"
+           data-it="Scarica ora" data-en="Download now">Scarica ora</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span>© <span id="year">2026</span> Shift Recorder</span>
+      <nav aria-label="Link">
+        <a href="https://github.com/UmbertoDiP/ShiftRecorder" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://github.com/UmbertoDiP/ShiftRecorder/releases" target="_blank" rel="noopener">Releases</a> ·
+        <a href="https://clearcvapp.com" target="_blank" rel="noopener">ClearCvApp</a> ·
+        <a href="https://umbertodipuorto.it" target="_blank" rel="noopener">umbertodipuorto.it</a>
+      </nav>
+    </div>
+    <p class="fine"
+       data-it="Shift Recorder è un progetto indipendente. La registrazione di conversazioni può richiedere il consenso di tutte le parti: l'utente è responsabile dell'uso conforme alla legge."
+       data-en="Shift Recorder is an independent project. Recording conversations may require all-party consent: the user is responsible for lawful use.">
+      Shift Recorder è un progetto indipendente. La registrazione di conversazioni può richiedere il consenso di tutte le parti: l'utente è responsabile dell'uso conforme alla legge.
+    </p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    const buttons = document.querySelectorAll('.lang button');
+    const nodes = document.querySelectorAll('[data-it]');
+
+    function apply(lang) {
+      nodes.forEach(function (node) {
+        const value = node.getAttribute('data-' + lang);
+        if (value) node.textContent = value;
+      });
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+      });
+      document.documentElement.lang = lang;
+      try { localStorage.setItem('shiftrecorder.lang', lang); } catch (e) {}
+    }
+
+    buttons.forEach(function (button) {
+      button.addEventListener('click', function () { apply(button.dataset.lang); });
+    });
+
+    let initial = 'it';
+    try { initial = localStorage.getItem('shiftrecorder.lang') || (navigator.language.startsWith('it') ? 'it' : 'en'); } catch (e) {}
+    apply(initial);
+
+    document.getElementById('year').textContent = String(new Date().getFullYear());
+  })();
+</script>
+</body>
+</html>
