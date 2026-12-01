@@ -2,7 +2,7 @@
 
 Landing statica (un solo `index.html`, zero build) per l'app Android Shift Recorder.
 
-- Download APK: https://github.com/UmbertoDiP/ShiftRecorder/releases/latest
+- Download APK: https://github.com/UmbertoDiP/Testimone/releases/latest
 - Deploy: Cloudflare Pages, progetto `shiftrecorder` -> https://shiftrecorder.pages.dev
 - Lingue: italiano (default) e inglese, switch in pagina (localStorage)
 - Banner promozionale: ClearCvApp (https://clearcvapp.com)
