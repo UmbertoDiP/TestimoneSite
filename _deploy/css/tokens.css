@@ -1,0 +1,26 @@
+/* Palette globale Testimone — fonte unica dei colori, raggi, ombre e spaziature. */
+:root {
+      --bg: #0b0f14;
+      --bg-soft: #111827;
+      --card: #151d29;
+      --line: #243041;
+      --text: #e5e7eb;
+      --muted: #9aa7b8;
+      --green: #34d399;
+      --green-ink: #06281c;
+      --blue: #60a5fa;
+      --radius: 18px;
+      --max: 1120px;
+    }
+:root {
+      --bg: #080b10;
+      --bg-soft: #0e131b;
+      --card: #121a24;
+      --line: #22303f;
+      --text: #eef2f7;
+      --muted: #93a1b3;
+      --green: #3ddc97;
+      --green-ink: #04231a;
+      --blue: #6aa9ff;
+      --radius: 20px;
+    }

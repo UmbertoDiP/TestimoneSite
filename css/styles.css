@@ -17,6 +17,7 @@
     /* Nav */
     header.nav {
       position: sticky; top: 0; z-index: 20;
+      -webkit-backdrop-filter: blur(12px);
       backdrop-filter: blur(12px);
       background: color-mix(in srgb, var(--bg) 82%, transparent);
       border-bottom: 1px solid var(--line);
@@ -27,9 +28,6 @@
     .nav-links { display: flex; gap: 18px; margin-left: auto; }
     .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; }
     .nav-links a:hover { color: var(--text); }
-    .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
-    .lang button { background: none; border: 0; color: var(--muted); padding: 6px 10px; font: inherit; font-size: 12px; cursor: pointer; }
-    .lang button[aria-pressed="true"] { background: var(--green); color: var(--green-ink); font-weight: 700; }
     .nav-cta { white-space: nowrap; }
 
     /* Buttons */
