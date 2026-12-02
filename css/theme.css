@@ -1,0 +1,115 @@
+/* Tema condiviso Testimone — landings + pagine legali.
+   Dark e' il default; `data-theme="light"` cambia solo le variabili, mai i componenti. */
+:root {
+  --bg: #080b10;
+  --bg-soft: #0e131b;
+  --card: #121a24;
+  --line: #22303f;
+  --text: #eef2f7;
+  --muted: #93a1b3;
+  --green: #3ddc97;
+  --green-ink: #04231a;
+  --blue: #6aa9ff;
+  --radius: 20px;
+  --shadow: 0 24px 60px rgba(0, 0, 0, .45);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #f8fafc;
+  --bg-soft: #eef2f7;
+  --card: #ffffff;
+  --line: #d5dee9;
+  --text: #0f172a;
+  --muted: #475569;
+  --green: #047857;
+  --green-ink: #ffffff;
+  --blue: #1d4ed8;
+  --shadow: 0 20px 50px rgba(15, 23, 42, .12);
+  color-scheme: light;
+}
+
+/* Toggle del tema: tre stati (sistema, chiaro, scuro) gestiti da assets/js/theme.js. */
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease;
+}
+.theme-toggle:hover { background: var(--bg-soft); }
+.theme-toggle:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .icon-moon { display: none; }
+[data-theme="light"] .theme-toggle .icon-sun { display: none; }
+[data-theme="light"] .theme-toggle .icon-moon { display: block; }
+
+/* Header della landing: barra unica, azioni a destra, drawer su mobile. */
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+.nav-toggle {
+  display: none;
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+.nav-toggle:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.nav-mobile {
+  display: none;
+  border-top: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg) 96%, transparent);
+}
+.nav-mobile.open { display: block; }
+.nav-mobile .wrap { padding: 14px 0 18px; display: grid; gap: 6px; }
+.nav-mobile a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 10px 4px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+.nav-mobile a:hover { background: var(--bg-soft); }
+.nav-mobile .nav-mobile-actions {
+  display: flex; align-items: center; gap: 10px;
+  padding-top: 10px; border-top: 1px solid var(--line); margin-top: 6px;
+}
+
+@media (max-width: 860px) {
+  .nav-links { display: none; }
+  .nav-toggle { display: inline-grid; place-items: center; }
+  .nav-cta { display: none; }
+  .nav-actions .lang,
+  .nav-actions > .lang-select { display: none; }
+  .nav-inner { gap: 8px; flex-wrap: nowrap; }
+  .brand { font-size: 18px; }
+  .brand svg { width: 32px; height: 32px; }
+}
+
+.lang-select {
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  padding: 0 10px;
+  font: inherit;
+  font-size: 14px;
+}
+.lang-select:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.lang-select option { color: #0f172a; background: #ffffff; }
+[data-theme="light"] .lang-select option { color: #0f172a; }
+
+/* Pagine legali: su mobile la lingua resta visibile (non c'e' il drawer). */
+@media (max-width: 860px) {
+  .nav-legal .nav-actions > .lang-select { display: inline-block; width: 108px; }
+  .nav-legal .brand { font-size: 15px; gap: 6px; }
+  .nav-legal .brand svg { width: 26px; height: 26px; }
+  .nav-legal .nav-inner { gap: 6px; }
+}

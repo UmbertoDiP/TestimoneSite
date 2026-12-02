@@ -1,0 +1,302 @@
+BUNDLE COPY LANDING TESTIMONE — italiano e inglese correnti
+
+Prodotto: Testimone, app Android open source che registra le chiamate del turno di lavoro, importa chat WhatsApp (esportazione) e SMS dei contatti scelti, registra sessioni dal vivo, calcola SHA-256 su ogni file, esporta ZIP/CSV/JSON. Nessun cloud obbligatorio, nessun account. PIN nel Keystore. Doppio motore (Standalone; Enhanced opzionale con Shizuku). Aggiornamenti con Obtainium.
+
+Vincoli di verita': niente funzioni inventate; niente nomi personali; niente riferimenti a modelli AI; niente emoji; non toccare i nomi propri (Testimone, WhatsApp, SMS, ZIP, CSV, JSON, PIN, SHA-256, Android, GitHub, Obtainium, ClearCvApp, Tino).
+
+[1] IT: Funzioni
+    EN: Features
+
+[2] IT: Messaggi
+    EN: Messages
+
+[3] IT: Registratore
+    EN: Recorder
+
+[4] IT: Tino
+    EN: Tino
+
+[5] IT: Come funziona
+    EN: How it works
+
+[6] IT: Scarica
+    EN: Download
+
+[7] IT: Gratis · Open source · Android 12+
+    EN: Free · Open source · Android 12+
+
+[8] IT: Registra tutto. Porta la prova.
+    EN: Record everything. Keep the proof.
+
+[9] IT: Testimone registra le chiamate del tuo turno di lavoro su Android e le sigilla con un hash SHA-256. Funziona subito; con Shizuku cattura anche lo stream interno della chiamata.
+    EN: Testimone records your work-shift calls on Android and seals each file with a SHA-256 hash. Works right away; with Shizuku it also captures the in-call audio stream.
+
+[10] IT: Scarica l'APK
+    EN: Download the APK
+
+[11] IT: Codice su GitHub
+    EN: Source on GitHub
+
+[12] IT: APK firmato · aggiornamenti automatici con Obtainium · nessun account richiesto
+    EN: Signed APK · automatic updates with Obtainium · no account required
+
+[13] IT: Doppio motore audio
+    EN: Dual audio engine
+
+[14] IT: Hash forense SHA-256
+    EN: SHA-256 forensic hash
+
+[15] IT: PIN nel Keystore
+    EN: PIN in the Keystore
+
+[16] IT: Export ZIP, CSV e JSON
+    EN: ZIP, CSV and JSON export
+
+[17] IT: WhatsApp e SMS nel registro
+    EN: WhatsApp and SMS in the register
+
+[18] IT: Registratore libero dal vivo
+    EN: Free live recorder
+
+[19] IT: Funzioni
+    EN: Features
+
+[20] IT: Quello che serve a un turno, senza fronzoli
+    EN: What a shift needs, nothing more
+
+[21] IT: Nessun cloud obbligatorio, nessun account: i file restano sul telefono finché decidi tu di esportarli.
+    EN: No mandatory cloud, no account: files stay on your phone until you decide to export them.
+
+[22] IT: Doppio motore
+    EN: Dual engine
+
+[23] IT: Standalone con microfono non processato; Enhanced con Shizuku (UID 2000) per lo stream della chiamata. Se Shizuku cade, si continua senza interrompere il turno.
+    EN: Standalone with unprocessed mic; Enhanced with Shizuku (UID 2000) for the call stream. If Shizuku drops, recording continues without interrupting the shift.
+
+[24] IT: Prova verificabile
+    EN: Verifiable proof
+
+[25] IT: Ogni file ha il suo SHA-256 calcolato sul contenuto consegnato, salvato nel database e nel manifest dell'export.
+    EN: Every file gets its SHA-256 computed on the delivered content, stored in the database and in the export manifest.
+
+[26] IT: Turno protetto
+    EN: Protected shift
+
+[27] IT: PIN verificato con HMAC nel Keystore Android, sblocco a tempo. Scegli chi registrare: contatti WhatsApp, rubrica o numero manuale.
+    EN: PIN verified with an HMAC key in the Android Keystore, time-limited unlock. Choose who to record: WhatsApp contacts, address book or a manual number.
+
+[28] IT: Export completo
+    EN: Full export
+
+[29] IT: Un archivio ZIP con CSV, JSON, manifest degli hash e tutti gli audio. Pronto per il foglio di calcolo o per l'archivio.
+    EN: A ZIP with CSV, JSON, hash manifest and all audio files. Ready for spreadsheets or archiving.
+
+[30] IT: Il registro
+    EN: The register
+
+[31] IT: La giornata diventa un calendario
+    EN: Your day becomes a calendar
+
+[32] IT: Scegli un giorno e trovi le voci divise per contatto: chi ha chiamato, quando, per quanto, con l'hash di ogni file. Anni di lavoro restano consultabili finché c'è spazio sul telefono.
+    EN: Pick a day and see recordings grouped by contact: who called, when, for how long, with each file's hash. Years of work stay browsable as long as the phone has room.
+
+[33] IT: Calendario, non elenco
+    EN: Calendar, not a list
+
+[34] IT: Pallini sui giorni con audio, oggi evidenziato, scorrimento dei mesi. Un tocco apre la giornata.
+    EN: Dots on days with audio, today highlighted, month scrolling. One tap opens the day.
+
+[35] IT: Etichette libere
+    EN: Free labels
+
+[36] IT: Marca le voci come turno, riunione, straordinario o con una parola tua. Ritrovi ed esporti per argomento.
+    EN: Tag recordings as shift, meeting, overtime or with your own word. Find and export by topic.
+
+[37] IT: Porta con te
+    EN: Take it with you
+
+[38] IT: ZIP del giorno, del contatto o della selezione: solo audio oppure con CSV, JSON e manifest degli hash. Poi Invia a… verso PC, Dropbox, OneDrive, Quick Share.
+    EN: ZIP of the day, the contact or the selection: audio only or with CSV, JSON and hash manifest. Then Share to your PC, Dropbox, OneDrive, Quick Share.
+
+[39] IT: Archivio
+    EN: Archive
+
+[40] IT: Le prove restano, nessuno le cancella da solo
+    EN: Proof stays, nothing deletes itself
+
+[41] IT: Anni, non mesi
+    EN: Years, not months
+
+[42] IT: La vista archivio mostra anno per anno quante voci hai, quanto spazio occupano e quanto dura l'insieme. Puoi esportare un anno intero in un ZIP.
+    EN: The archive view shows, year by year, how many recordings you have, how much space they take and their total duration. You can export a whole year as a ZIP.
+
+[43] IT: Controllo di integrità
+    EN: Integrity check
+
+[44] IT: Un comando verifica che ogni audio esista ancora e che il suo SHA-256 corrisponda: la prova vale anche a distanza di anni.
+    EN: One check confirms every audio still exists and its SHA-256 matches: the proof holds years later.
+
+[45] IT: Quando lo spazio scarseggia l'app te lo dice e propone di esportare. La cancellazione parte solo con una conferma esplicita, anno per anno.
+    EN: When space runs low the app tells you and offers to export. Deletion only starts with an explicit confirmation, year by year.
+
+[46] IT: Messaggi
+    EN: Messages
+
+[47] IT: La chiamata non basta: c’è anche quello che è scritto
+    EN: A call is not everything: there is also what is written
+
+[48] IT: Importi l’esportazione di una chat WhatsApp e gli SMS dei contatti che scegli. Restano sul telefono con data, ora e media, nella stessa giornata delle chiamate.
+    EN: Import a WhatsApp chat export and the SMS from the contacts you choose. They stay on the phone with date, time and media, in the same day as the calls.
+
+[49] IT: WhatsApp, testo e media
+    EN: WhatsApp, text and media
+
+[50] IT: Esporti la chat da WhatsApp e la importi: messaggi, foto e vocali entrano nel registro, con l’impronta SHA-256 del file importato.
+    EN: Export the chat from WhatsApp and import it: messages, photos and voice notes enter the register, with the SHA-256 of the imported file.
+
+[51] IT: SMS solo dai contatti scelti
+    EN: SMS only from chosen contacts
+
+[52] IT: Nessuna lettura di tutta la casella: gli SMS arrivano solo dalle persone che hai scelto per il turno, e restano sul telefono.
+    EN: No reading of the whole inbox: SMS come only from the people you chose for the shift, and they stay on the phone.
+
+[53] IT: Metadati completi
+    EN: Complete metadata
+
+[54] IT: Tipo di chiamata, SIM, durata, segmenti e hash: tutto quello che Android espone, niente inventato e niente perso.
+    EN: Call type, SIM, duration, segments and hash: everything Android exposes, nothing invented and nothing lost.
+
+[55] IT: Registratore libero
+    EN: Free recorder
+
+[56] IT: Quando non c’è una chiamata, ma devi comunque tutelarti
+    EN: When there is no call, but you still need a record
+
+[57] IT: Avvii una sessione libera e registri la conversazione dal vivo: un colloquio, una riunione, una spiegazione. Resta sul telefono e finisce nel registro con le altre voci.
+    EN: Start a free session and record the live conversation: a talk, a meeting, an explanation. It stays on the phone and enters the register with the other entries.
+
+[58] IT: Un tocco per iniziare
+    EN: One tap to start
+
+[59] IT: Dai un nome alla sessione e premi avvia. Il telefono resta in tasca: la registrazione continua anche a schermo spento.
+    EN: Name the session and press start. The phone stays in your pocket: recording continues with the screen off.
+
+[60] IT: Salvata ogni dieci minuti
+    EN: Saved every ten minutes
+
+[61] IT: La sessione viene divisa in parti: se l’app si chiude o il telefono si spegne, quello che hai già registrato non si perde.
+    EN: The session is split into parts: if the app closes or the phone shuts down, what you already recorded is not lost.
+
+[62] IT: Catalogata come le chiamate
+    EN: Catalogued like calls
+
+[63] IT: Titolo, data, durata e impronta SHA-256: la sessione compare nel calendario del giorno e si esporta con il resto della prova.
+    EN: Title, date, duration and SHA-256 fingerprint: the session appears in the day calendar and exports with the rest of the evidence.
+
+[64] IT: Come funziona
+    EN: How it works
+
+[65] IT: Tre passi, poi pensa al lavoro
+    EN: Three steps, then focus on work
+
+[66] IT: Imposta il PIN e avvia il turno
+    EN: Set the PIN and start the shift
+
+[67] IT: Il servizio in primo piano tiene vivo il turno; il PIN vive solo nel Keystore.
+    EN: A foreground service keeps the shift alive; the PIN lives only in the Keystore.
+
+[68] IT: Scegli chi registrare
+    EN: Choose who to record
+
+[69] IT: Importa i contatti WhatsApp, prendi dalla rubrica o aggiungi un numero. Puoi includere anche chi non è in rubrica.
+    EN: Import WhatsApp contacts, pick from the address book or add a number. You can also include unknown callers.
+
+[70] IT: Esporta e conserva l'hash
+    EN: Export and keep the hash
+
+[71] IT: A fine turno scarichi lo ZIP con gli audio e il manifest: la prova viaggia con il file.
+    EN: At the end of the shift you download the ZIP with audio and manifest: the proof travels with the file.
+
+[72] IT: PIN del turno, protetto dal Keystore
+    EN: Shift PIN, protected by the Keystore
+
+[73] IT: Dashboard: motore, contatti e registrazioni
+    EN: Dashboard: engine, contacts and recordings
+
+[74] IT: Dai creatori di Testimone
+    EN: From the makers of Testimone
+
+[75] IT: Il CV che passa gli ATS: ClearCvApp
+    EN: The CV that gets past ATS: ClearCvApp
+
+[76] IT: Crea, adatta e verifica il tuo CV contro i sistemi automatici di selezione. Provalo gratis.
+    EN: Build, tailor and test your CV against automated screening systems. Try it free.
+
+[77] IT: Vai a ClearCvApp
+    EN: Open ClearCvApp
+
+[78] IT: Chi ti accompagna
+    EN: Who stands with you
+
+[79] IT: Tino non giudica: mette in fila i fatti
+    EN: Tino does not judge: he puts the facts in order
+
+[80] IT: È il testimone del prodotto: ascolta quando avvii il turno, conserva quello che resta, certifica ogni file con l’hash. Non è un poliziotto e non è un robot.
+    EN: He is the product’s witness: he listens when you start the shift, keeps what remains, certifies every file with its hash. He is not a police officer and not a robot.
+
+[81] IT: Ascolta: la registrazione parte solo quando la avvii tu.
+    EN: Listens: recording starts only when you start it.
+
+[82] IT: Conserva: anni di voci, senza cancellazioni automatiche.
+    EN: Keeps: years of entries, with no automatic deletion.
+
+[83] IT: Certifica: SHA-256 su ogni file consegnato.
+    EN: Certifies: SHA-256 on every delivered file.
+
+[84] IT: Domande frequenti
+    EN: Frequently asked questions
+
+[85] IT: Serve il root o Shizuku?
+    EN: Do I need root or Shizuku?
+
+[86] IT: No. L'app funziona subito in modalità Standalone. Shizuku è opzionale: se è installato e autorizzato, l'app usa il processo shell per catturare lo stream interno della chiamata.
+    EN: No. The app works immediately in Standalone mode. Shizuku is optional: if installed and authorised, the app uses the shell process to capture the in-call audio stream.
+
+[87] IT: Come si aggiorna l'app?
+    EN: How does the app update?
+
+[88] IT: Con Obtainium: aggiungi l'URL del repository GitHub e ricevi le nuove versioni firmate direttamente dalle release. Nessun Play Store.
+    EN: With Obtainium: add the GitHub repository URL and get new signed versions straight from the releases. No Play Store.
+
+[89] IT: È legale registrare le chiamate?
+    EN: Is call recording legal?
+
+[90] IT: Dipende dal Paese: in molti ordinamenti serve il consenso di tutte le parti. Testimone non aggira nulla e non nasconde la registrazione; verifica le regole che ti riguardano.
+    EN: It depends on the country: many jurisdictions require all-party consent. Testimone does not bypass anything or hide the recording; check the rules that apply to you.
+
+[91] IT: Dove finiscono le registrazioni?
+    EN: Where do recordings go?
+
+[92] IT: Nello spazio privato dell'app sul telefono. Escono solo quando esporti lo ZIP e decidi tu dove salvarlo o condividerlo.
+    EN: In the app's private storage on your phone. They leave only when you export the ZIP and decide where to save or share it.
+
+[93] IT: Pronto in un minuto
+    EN: Ready in a minute
+
+[94] IT: Scarica l'APK e prova il primo turno
+    EN: Download the APK and try your first shift
+
+[95] IT: Gratis, open source, senza account. Aggiornamenti automatici con Obtainium.
+    EN: Free, open source, no account. Automatic updates with Obtainium.
+
+[96] IT: Scarica ora
+    EN: Download now
+
+[97] IT: Privacy
+    EN: Privacy
+
+[98] IT: Termini
+    EN: Terms
+
+[99] IT: Testimone è un progetto indipendente. La registrazione di conversazioni può richiedere il consenso di tutte le parti: l'utente è responsabile dell'uso conforme alla legge.
+    EN: Testimone is an independent project. Recording conversations may require all-party consent: the user is responsible for lawful use.

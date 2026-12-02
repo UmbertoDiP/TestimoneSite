@@ -1,0 +1,342 @@
+[
+ {
+  "current_it": "Gratis · Open source · Android 12+",
+  "it": "Gratis e open source su Android 12+",
+  "en": "Free and open source on Android 12+"
+ },
+ {
+  "current_it": "Registra tutto. Porta la prova.",
+  "it": "Registra il turno e tieni la prova sul telefono",
+  "en": "Record your shift and keep the proof on your phone"
+ },
+ {
+  "current_it": "Testimone registra le chiamate del tuo turno di lavoro su Android e le sigilla con un hash SHA-256. Funziona subito; con Shizuku cattura anche lo stream interno della chiamata.",
+  "it": "Tieni traccia delle chiamate di lavoro con una prova verificabile su Android. Funziona subito con il microfono, oppure con Shizuku per catturare l'audio interno della chiamata e salva un codice SHA-256 su ogni file.",
+  "en": "Keep track of work calls with verifiable proof on Android. It works right away with the microphone, or with Shizuku to capture internal call audio, and saves a SHA-256 code on every file."
+ },
+ {
+  "current_it": "Scarica l'APK",
+  "it": "Scarica l'APK",
+  "en": "Download the APK"
+ },
+ {
+  "current_it": "APK firmato · aggiornamenti automatici con Obtainium · nessun account richiesto",
+  "it": "APK firmato, nessun account, aggiornamenti con Obtainium sul tuo Android.",
+  "en": "Signed APK, no account, updates via Obtainium on your Android."
+ },
+ {
+  "current_it": "Doppio motore audio",
+  "it": "Due modalità audio",
+  "en": "Two audio modes"
+ },
+ {
+  "current_it": "Hash forense SHA-256",
+  "it": "Codice SHA-256 per file",
+  "en": "SHA-256 code per file"
+ },
+ {
+  "current_it": "PIN nel Keystore",
+  "it": "PIN protetto su Android",
+  "en": "PIN protected on Android"
+ },
+ {
+  "current_it": "Export ZIP, CSV e JSON",
+  "it": "Esporta in ZIP, CSV e JSON",
+  "en": "Export as ZIP, CSV and JSON"
+ },
+ {
+  "current_it": "WhatsApp e SMS nel registro",
+  "it": "WhatsApp e SMS nel registro",
+  "en": "WhatsApp and SMS in the log"
+ },
+ {
+  "current_it": "Registratore libero dal vivo",
+  "it": "Registrazioni dal vivo",
+  "en": "Live recordings"
+ },
+ {
+  "current_it": "Quello che serve a un turno, senza fronzoli",
+  "it": "Tutto quello che ti serve durante il turno, senza passaggi inutili",
+  "en": "Everything you need during a shift, without extra steps"
+ },
+ {
+  "current_it": "Nessun cloud obbligatorio, nessun account: i file restano sul telefono finché decidi tu di esportarli.",
+  "it": "Le tue registrazioni restano sul telefono finché scegli tu di esportarle. Non serve creare un account e non c'è alcun invio automatico online.",
+  "en": "Your recordings stay on your phone until you choose to export them. No account is needed and nothing is sent online automatically."
+ },
+ {
+  "current_it": "Doppio motore",
+  "it": "Continua a registrare senza fermarti",
+  "en": "Keep recording without interruption"
+ },
+ {
+  "current_it": "Standalone con microfono non processato; Enhanced con Shizuku (UID 2000) per lo stream della chiamata. Se Shizuku cade, si continua senza interrompere il turno.",
+  "it": "Puoi usare subito il microfono del telefono oppure collegare Shizuku per registrare lo stream interno della chiamata. Se Shizuku si scollega, la registrazione prosegue senza interrompere il turno.",
+  "en": "You can use the phone microphone right away or connect Shizuku to record the internal call stream. If Shizuku disconnects, recording continues without interrupting your shift."
+ },
+ {
+  "current_it": "Prova verificabile",
+  "it": "Controlla che il file non sia cambiato",
+  "en": "Check that a file has not changed"
+ },
+ {
+  "current_it": "Ogni file ha il suo SHA-256 calcolato sul contenuto consegnato, salvato nel database e nel manifest dell'export.",
+  "it": "Ogni registrazione riceve un codice SHA-256 calcolato sul file salvato. Puoi confrontarlo in seguito tramite il registro interno o l'elenco incluso nell'esportazione.",
+  "en": "Every recording gets a SHA-256 code calculated on the saved file. You can check it later using the app database or the file list included in your export."
+ },
+ {
+  "current_it": "Turno protetto",
+  "it": "Decidi chi registrare e proteggi il turno",
+  "en": "Choose who to record and protect the shift"
+ },
+ {
+  "current_it": "PIN verificato con HMAC nel Keystore Android, sblocco a tempo. Scegli chi registrare: contatti WhatsApp, rubrica o numero manuale.",
+  "it": "Seleziona i contatti WhatsApp, i numeri in rubrica o un numero manuale da registrare. Il tuo PIN resta protetto nell'area sicura di Android con sblocco a tempo.",
+  "en": "Pick WhatsApp contacts, address book entries, or a manual number to record. Your PIN stays protected in Android's secure storage with time-limited unlock."
+ },
+ {
+  "current_it": "Export completo",
+  "it": "Porta fuori tutto in un unico archivio",
+  "en": "Take everything out in one archive"
+ },
+ {
+  "current_it": "Un archivio ZIP con CSV, JSON, manifest degli hash e tutti gli audio. Pronto per il foglio di calcolo o per l'archivio.",
+  "it": "Scarica un archivio ZIP con i file audio, i dati in CSV e JSON e l'elenco dei codici SHA-256. È pronto per essere aperto in un foglio di calcolo o archiviato.",
+  "en": "Download a ZIP archive with your audio files, CSV and JSON data, and the list of SHA-256 codes. It is ready for a spreadsheet or long-term storage."
+ },
+ {
+  "current_it": "La giornata diventa un calendario",
+  "it": "Ritrova ogni chiamata per giorno e contatto",
+  "en": "Find every call by day and contact"
+ },
+ {
+  "current_it": "Scegli un giorno e trovi le voci divise per contatto: chi ha chiamato, quando, per quanto, con l'hash di ogni file. Anni di lavoro restano consultabili finché c'è spazio sul telefono.",
+  "it": "Apri un giorno sul calendario per vedere chi ha chiamato, a che ora e quanto è durata la conversazione, con l'hash di ogni file. Lo storico resta consultabile finché hai spazio sul telefono.",
+  "en": "Open a day on the calendar to see who called, when, and for how long, with each file's hash. Your history stays browsable as long as your phone has space."
+ },
+ {
+  "current_it": "Calendario, non elenco",
+  "it": "Apri subito il giorno che ti interessa",
+  "en": "Open the day you need in one tap"
+ },
+ {
+  "current_it": "Pallini sui giorni con audio, oggi evidenziato, scorrimento dei mesi. Un tocco apre la giornata.",
+  "it": "Scorri i mesi e individua a colpo d'occhio i giorni con registrazioni. Tocca una data per aprire subito le voci di quella giornata.",
+  "en": "Scroll through months and spot days with recordings at a glance. Tap any date to open that day's entries right away."
+ },
+ {
+  "current_it": "Etichette libere",
+  "it": "Raggruppa le registrazioni per argomento",
+  "en": "Group recordings by topic"
+ },
+ {
+  "current_it": "Marca le voci come turno, riunione, straordinario o con una parola tua. Ritrovi ed esporti per argomento.",
+  "it": "Aggiungi etichette come turno, riunione, straordinario o una parola scelta da te. Così puoi filtrare ed esportare solo quello che ti serve.",
+  "en": "Add tags like shift, meeting, overtime, or a word of your own. That lets you filter and export only what you need."
+ },
+ {
+  "current_it": "Porta con te",
+  "it": "Invia dove vuoi solo ciò che selezioni",
+  "en": "Send only what you select where you want"
+ },
+ {
+  "current_it": "ZIP del giorno, del contatto o della selezione: solo audio oppure con CSV, JSON e manifest degli hash. Poi Invia a… verso PC, Dropbox, OneDrive, Quick Share.",
+  "it": "Crea uno ZIP per un giorno, un contatto o una selezione di voci, scegliendo se includere i dati CSV, JSON e gli hash. Poi condividilo verso PC, Dropbox, OneDrive o Quick Share.",
+  "en": "Create a ZIP for a day, a contact, or selected items, choosing whether to include CSV, JSON, and hash data. Then share it to your PC, Dropbox, OneDrive, or Quick Share."
+ },
+ {
+  "current_it": "Le prove restano, nessuno le cancella da solo",
+  "it": "Conserva lo storico senza cancellazioni automatiche",
+  "en": "Keep your history without automatic deletions"
+ },
+ {
+  "current_it": "La vista archivio mostra anno per anno quante voci hai, quanto spazio occupano e quanto dura l'insieme. Puoi esportare un anno intero in un ZIP.",
+  "it": "Controlla anno per anno quante registrazioni hai salvato, quanto spazio occupano e la durata totale. Puoi esportare un intero anno in un unico file ZIP.",
+  "en": "Check year by year how many recordings you saved, how much space they use, and their total duration. You can export a full year into a single ZIP file."
+ },
+ {
+  "current_it": "Un comando verifica che ogni audio esista ancora e che il suo SHA-256 corrisponda: la prova vale anche a distanza di anni.",
+  "it": "Avvia il controllo integrato per verificare che ogni file audio sia ancora presente e che il suo SHA-256 corrisponda. Così puoi verificare i file anche dopo anni.",
+  "en": "Run the built-in check to confirm every audio file is still there and its SHA-256 matches. That lets you verify files even years later."
+ },
+ {
+  "current_it": "Quando lo spazio scarseggia l'app te lo dice e propone di esportare. La cancellazione parte solo con una conferma esplicita, anno per anno.",
+  "it": "Se lo spazio sul telefono sta per finire, l'app ti avvisa e ti suggerisce di esportare. Nessun anno viene eliminato senza la tua conferma esplicita.",
+  "en": "If phone space runs low, the app alerts you and suggests exporting. No year is deleted without your explicit confirmation."
+ },
+ {
+  "current_it": "La chiamata non basta: c’è anche quello che è scritto",
+  "it": "Tieni insieme chiamate e messaggi della stessa giornata",
+  "en": "Keep calls and messages from the same day together"
+ },
+ {
+  "current_it": "Importi l’esportazione di una chat WhatsApp e gli SMS dei contatti che scegli. Restano sul telefono con data, ora e media, nella stessa giornata delle chiamate.",
+  "it": "Importa l'esportazione di una chat WhatsApp e gli SMS dei contatti che scegli. Restano sul telefono con data, ora e allegati, affiancati alle chiamate dello stesso giorno.",
+  "en": "Import a WhatsApp chat export and SMS messages from contacts you choose. They stay on your phone with date, time, and media, right alongside that day's calls."
+ },
+ {
+  "current_it": "WhatsApp, testo e media",
+  "it": "Porta nel registro chat, foto e vocali di WhatsApp",
+  "en": "Bring WhatsApp chats, photos, and voice notes into the log"
+ },
+ {
+  "current_it": "Esporti la chat da WhatsApp e la importi: messaggi, foto e vocali entrano nel registro, con l’impronta SHA-256 del file importato.",
+  "it": "Esporta la chat da WhatsApp e importala nell'app: messaggi, foto e vocali entrano nella cronologia insieme all'impronta SHA-256 del file importato.",
+  "en": "Export a chat from WhatsApp and import it into the app: messages, photos, and voice notes join your history along with the imported file's SHA-256 fingerprint."
+ },
+ {
+  "current_it": "SMS solo dai contatti scelti",
+  "it": "Importa gli SMS solo dai contatti che indichi tu",
+  "en": "Import SMS only from the contacts you specify"
+ },
+ {
+  "current_it": "Nessuna lettura di tutta la casella: gli SMS arrivano solo dalle persone che hai scelto per il turno, e restano sul telefono.",
+  "it": "L'app non legge l'intera casella SMS: importa solo i messaggi dei contatti selezionati per il turno e li mantiene sul telefono.",
+  "en": "The app does not read your whole SMS inbox: it brings in only messages from contacts selected for your shift and keeps them on your phone."
+ },
+ {
+  "current_it": "Metadati completi",
+  "it": "Salva i dettagli tecnici di ogni voce",
+  "en": "Keep technical details for every entry"
+ },
+ {
+  "current_it": "Tipo di chiamata, SIM, durata, segmenti e hash: tutto quello che Android espone, niente inventato e niente perso.",
+  "it": "Ogni voce conserva tipo di chiamata, SIM, durata, segmenti e codice hash, usando solo i dati forniti da Android senza aggiungere informazioni fittizie.",
+  "en": "Each entry keeps call type, SIM, duration, segments, and hash code, using only data exposed by Android with nothing invented or dropped."
+ },
+ {
+  "current_it": "Quando non c’è una chiamata, ma devi comunque tutelarti",
+  "it": "Registra conversazioni dal vivo anche senza chiamata",
+  "en": "Record live conversations even without a phone call"
+ },
+ {
+  "current_it": "Avvii una sessione libera e registri la conversazione dal vivo: un colloquio, una riunione, una spiegazione. Resta sul telefono e finisce nel registro con le altre voci.",
+  "it": "Avvia una sessione libera per registrare colloqui, riunioni o spiegazioni dal vivo. L'audio resta sul telefono e compare nel registro insieme alle altre voci.",
+  "en": "Start a free session to record talks, meetings, or explanations live. The audio stays on your phone and appears in the log alongside your other entries."
+ },
+ {
+  "current_it": "Un tocco per iniziare",
+  "it": "Avvia la registrazione e tieni il telefono in tasca",
+  "en": "Start recording and keep your phone in your pocket"
+ },
+ {
+  "current_it": "Dai un nome alla sessione e premi avvia. Il telefono resta in tasca: la registrazione continua anche a schermo spento.",
+  "it": "Scrivi un nome per la sessione e tocca avvia. La registrazione prosegue anche con lo schermo spento mentre tieni il telefono in tasca.",
+  "en": "Give the session a name and tap start. Recording continues with the screen off while your phone stays in your pocket."
+ },
+ {
+  "current_it": "Salvata ogni dieci minuti",
+  "it": "Riduci il rischio di perdere audio lunghi",
+  "en": "Reduce the risk of losing long recordings"
+ },
+ {
+  "current_it": "La sessione viene divisa in parti: se l’app si chiude o il telefono si spegne, quello che hai già registrato non si perde.",
+  "it": "L'app divide la registrazione in segmenti periodici. Se l'app si chiude o il telefono si spegne, le parti già salvate restano al sicuro.",
+  "en": "The app splits the recording into regular segments. If the app closes or the phone shuts down, already saved parts stay intact."
+ },
+ {
+  "current_it": "Catalogata come le chiamate",
+  "it": "Ritrova ogni sessione dal vivo nel calendario",
+  "en": "Find every live session on the day calendar"
+ },
+ {
+  "current_it": "Titolo, data, durata e impronta SHA-256: la sessione compare nel calendario del giorno e si esporta con il resto della prova.",
+  "it": "Ogni sessione ha titolo, data, durata e impronta SHA-256. Viene inserita nel calendario del giorno e può essere esportata insieme al resto del turno.",
+  "en": "Each session has a title, date, duration, and SHA-256 fingerprint. It appears on that day's calendar and exports with the rest of your shift records."
+ },
+ {
+  "current_it": "Tre passi, poi pensa al lavoro",
+  "it": "Configura il turno in tre passaggi e torna al lavoro",
+  "en": "Set up your shift in three steps and get back to work"
+ },
+ {
+  "current_it": "Imposta il PIN e avvia il turno",
+  "it": "Imposta il PIN e avvia il turno",
+  "en": "Set your PIN and start the shift"
+ },
+ {
+  "current_it": "Il servizio in primo piano tiene vivo il turno; il PIN vive solo nel Keystore.",
+  "it": "Attiva il turno con il tuo PIN salvato nell'area sicura di Android. L'app resta attiva in primo piano durante il turno senza richiedere un account.",
+  "en": "Start your shift with a PIN stored in Android's secure area. The app stays active in the foreground during your shift with no account required."
+ },
+ {
+  "current_it": "Scegli chi registrare",
+  "it": "Scegli chi registrare",
+  "en": "Choose who to record"
+ },
+ {
+  "current_it": "Importa i contatti WhatsApp, prendi dalla rubrica o aggiungi un numero. Puoi includere anche chi non è in rubrica.",
+  "it": "Seleziona i contatti da WhatsApp o dalla rubrica oppure aggiungi un numero a mano. Puoi includere anche i numeri sconosciuti che non hai salvato.",
+  "en": "Select contacts from WhatsApp or your address book, or enter a number manually. You can also include unknown callers not saved in your contacts."
+ },
+ {
+  "current_it": "Esporta e conserva l'hash",
+  "it": "Esporta e conserva l'hash",
+  "en": "Export and keep the hash"
+ },
+ {
+  "current_it": "A fine turno scarichi lo ZIP con gli audio e il manifest: la prova viaggia con il file.",
+  "it": "A fine turno esporta il file ZIP con le registrazioni e l'elenco degli SHA-256. Ogni file conserva il proprio codice di verifica anche dopo l'esportazione.",
+  "en": "At the end of your shift, export the ZIP file with your recordings and the list of SHA-256 codes. Every file keeps its verification code after export."
+ },
+ {
+  "current_it": "Tino non giudica: mette in fila i fatti",
+  "it": "Tino ordina i dati del turno senza interpretazioni",
+  "en": "Tino organizes shift records without interpretation"
+ },
+ {
+  "current_it": "È il testimone del prodotto: ascolta quando avvii il turno, conserva quello che resta, certifica ogni file con l’hash. Non è un poliziotto e non è un robot.",
+  "it": "Tino rappresenta il funzionamento dell'app: registra quando avvii tu, mantiene lo storico sul telefono e associa un hash SHA-256 a ogni file. Non prende decisioni al posto tuo.",
+  "en": "Tino represents how the app works: it records when you start, keeps your history on the phone, and attaches a SHA-256 hash to each file. It makes no calls on your behalf."
+ },
+ {
+  "current_it": "Ascolta: la registrazione parte solo quando la avvii tu.",
+  "it": "Registra solo quando avvii tu il turno o una sessione dal vivo.",
+  "en": "Records only when you start a shift or a live session."
+ },
+ {
+  "current_it": "Conserva: anni di voci, senza cancellazioni automatiche.",
+  "it": "Conserva le registrazioni anno per anno finché hai spazio sul telefono, senza cancellazioni automatiche.",
+  "en": "Keeps recordings year by year while your phone has space, with no automatic deletion."
+ },
+ {
+  "current_it": "Certifica: SHA-256 su ogni file consegnato.",
+  "it": "Associa un hash SHA-256 a ogni file per verificarne l'integrità nel tempo.",
+  "en": "Attaches a SHA-256 hash to every file so you can verify integrity over time."
+ },
+ {
+  "current_it": "No. L'app funziona subito in modalità Standalone. Shizuku è opzionale: se è installato e autorizzato, l'app usa il processo shell per catturare lo stream interno della chiamata.",
+  "it": "No, non servono né root né Shizuku per iniziare. L'app funziona subito con il microfono, mentre Shizuku è opzionale se vuoi catturare anche lo stream audio interno della chiamata.",
+  "en": "No, you do not need root or Shizuku to start. The app works right away with the microphone, while Shizuku is optional if you also want to capture internal call audio."
+ },
+ {
+  "current_it": "Con Obtainium: aggiungi l'URL del repository GitHub e ricevi le nuove versioni firmate direttamente dalle release. Nessun Play Store.",
+  "it": "Puoi aggiornare l'app tramite Obtainium collegando il repository GitHub di Testimone. Ricevi così le release firmate direttamente da GitHub, senza passare dal Play Store.",
+  "en": "You can update the app through Obtainium by adding Testimone's GitHub repository URL. You get signed releases straight from GitHub without using the Play Store."
+ },
+ {
+  "current_it": "Dipende dal Paese: in molti ordinamenti serve il consenso di tutte le parti. Testimone non aggira nulla e non nasconde la registrazione; verifica le regole che ti riguardano.",
+  "it": "Le regole cambiano in base al Paese e spesso richiedono il consenso dei partecipanti. Testimone non applica aggiramenti o mascheramenti: controlla sempre la normativa del tuo Paese prima di registrare.",
+  "en": "Rules vary by country and often require consent from participants. Testimone uses no bypasses or hiding features, so check the laws in your country before recording."
+ },
+ {
+  "current_it": "Nello spazio privato dell'app sul telefono. Escono solo quando esporti lo ZIP e decidi tu dove salvarlo o condividerlo.",
+  "it": "Restano nello spazio privato dell'app sul tuo telefono Android. Vengono esportate solo quando generi uno ZIP e scegli tu dove salvarlo o inviarlo.",
+  "en": "They stay in the app's private storage on your Android phone. They only leave when you export a ZIP and choose where to save or share it."
+ },
+ {
+  "current_it": "Scarica l'APK e prova il primo turno",
+  "it": "Scarica l'APK e registra il primo turno",
+  "en": "Download the APK and record your first shift"
+ },
+ {
+  "current_it": "Gratis, open source, senza account. Aggiornamenti automatici con Obtainium.",
+  "it": "Gratis, open source e senza account. Puoi aggiornare l'app su Android tramite Obtainium.",
+  "en": "Free, open source, and no account required. You can update the app on Android with Obtainium."
+ },
+ {
+  "current_it": "Scarica ora",
+  "it": "Scarica l'APK ora",
+  "en": "Download the APK now"
+ }
+]

@@ -1,0 +1,96 @@
+{
+  "updated": "2 dicembre 2026",
+  "contact": "https://github.com/UmbertoDiP/Testimone",
+  "docs": {
+    "privacy": {
+      "title": { "it": "Informativa privacy", "en": "Privacy policy" },
+      "sections": [
+        { "h": { "it": "1. Titolare del trattamento", "en": "1. Data controller" },
+          "p": { "it": "Testimone e' un progetto open source. Per esercitare i diritti o chiedere informazioni scrivi dal repository ufficiale: github.com/UmbertoDiP/Testimone (sezione Issues). I riferimenti completi del titolare sono disponibili su richiesta.", "en": "Testimone is an open source project. To exercise your rights or ask for information, write from the official repository: github.com/UmbertoDiP/Testimone (Issues section). Full controller details are available on request." } },
+        { "h": { "it": "2. Quali dati tratta l'app", "en": "2. What data the app processes" },
+          "p": { "it": "Sul telefono: registrazioni audio delle chiamate e delle sessioni dal vivo che avvii, messaggi WhatsApp importati dall'esportazione della chat, SMS dei soli contatti che scegli, contatti selezionati, PIN del turno (salvato nel Keystore Android, mai in chiaro).", "en": "On the phone: audio recordings of calls and live sessions you start, WhatsApp messages imported from the chat export, SMS only from the contacts you choose, selected contacts, the shift PIN (stored in the Android Keystore, never in plain text)." } },
+        { "h": { "it": "3. Cloud opzionale", "en": "3. Optional cloud" },
+          "p": { "it": "Se attivi il cloud: account Google (identificativo ed email mascherata), backup cifrati sul server. La chiave di cifratura resta sul tuo telefono: il fornitore conserva solo ciphertext e non puo' leggere i contenuti.", "en": "If you enable the cloud: a Google account (identifier and masked email) and encrypted backups on the server. The encryption key stays on your phone: the provider stores only ciphertext and cannot read the content." } },
+        { "h": { "it": "4. Sito web", "en": "4. Website" },
+          "p": { "it": "Il sito e' statico. Non usa cookie di profilazione. Tema e lingua sono salvati nel localStorage del browser. L'hosting (Cloudflare) registra log tecnici per sicurezza e disponibilita'.", "en": "The website is static. It does not use profiling cookies. Theme and language are stored in the browser's localStorage. The host (Cloudflare) keeps technical logs for security and availability." } },
+        { "h": { "it": "5. Finalita' e basi giuridiche", "en": "5. Purposes and legal bases" },
+          "p": { "it": "Registrazioni e messaggi restano sul dispositivo e sono trattati per eseguire il servizio che chiedi (art. 6.1.b GDPR). Il cloud e' attivato solo con il tuo consenso (art. 6.1.a). I log del sito rispondono al legittimo interesse alla sicurezza (art. 6.1.f).", "en": "Recordings and messages stay on your device and are processed to provide the service you request (Art. 6(1)(b) GDPR). The cloud is enabled only with your consent (Art. 6(1)(a)). Website logs rely on the legitimate interest in security (Art. 6(1)(f))." } },
+        { "h": { "it": "6. Conservazione", "en": "6. Retention" },
+          "p": { "it": "I dati locali restano finche' non li cancelli tu (o disinstalli l'app). I backup cloud restano finche' non li elimini o cancelli nel account. I log tecnici del sito sono conservati per il tempo minimo necessario alla sicurezza.", "en": "Local data stays until you delete it (or uninstall the app). Cloud backups stay until you delete them or cancel the account. Website technical logs are kept for the minimum time needed for security." } },
+        { "h": { "it": "7. Destinatari", "en": "7. Recipients" },
+          "p": { "it": "Cloudflare (hosting e storage), Google (accesso con Google, se lo usi). Nessuna vendita dei dati, nessuna pubblicita' profilata, nessun accesso ai contenuti delle registrazioni.", "en": "Cloudflare (hosting and storage), Google (Google sign-in, if you use it). No data selling, no profiled advertising, no access to recording content." } },
+        { "h": { "it": "8. Trasferimenti fuori dall'UE", "en": "8. Transfers outside the EU" },
+          "p": { "it": "I fornitori possono trattare dati fuori dall'UE con le garanzie previste (clausole contrattuali standard).", "en": "Providers may process data outside the EU with the applicable safeguards (standard contractual clauses)." } },
+        { "h": { "it": "9. I tuoi diritti", "en": "9. Your rights" },
+          "p": { "it": "Accesso, rettifica, cancellazione, portabilita', limitazione e opposizione. Puoi proporre reclamo al Garante per la protezione dei dati personali. Per esercitarli scrivi dal repository ufficiale.", "en": "Access, rectification, erasure, portability, restriction and objection. You may lodge a complaint with the Italian data protection authority. To exercise them, write from the official repository." } },
+        { "h": { "it": "10. Sicurezza", "en": "10. Security" },
+          "p": { "it": "Cifratura AES-GCM a blocchi, chiave protetta con Argon2id, hash SHA-256 su ogni file esportato, PIN nel Keystore. Nessun sistema e' infallibile: conserva una copia dei file che ti servono.", "en": "Chunked AES-GCM encryption, key protected with Argon2id, SHA-256 hash on every exported file, PIN in the Keystore. No system is infallible: keep a copy of the files you need." } },
+        { "h": { "it": "11. Modifiche", "en": "11. Changes" },
+          "p": { "it": "Questa informativa puo' essere aggiornata: la data in testa indica la versione vigente.", "en": "This policy may be updated: the date at the top shows the current version." } }
+      ]
+    },
+    "terms": {
+      "title": { "it": "Termini di servizio", "en": "Terms of service" },
+      "sections": [
+        { "h": { "it": "1. Accettazione", "en": "1. Acceptance" },
+          "p": { "it": "Usando Testimone accetti questi termini. Se non li accetti, non usare l'app.", "en": "By using Testimone you accept these terms. If you do not accept them, do not use the app." } },
+        { "h": { "it": "2. Il servizio", "en": "2. The service" },
+          "p": { "it": "Testimone e' un'app Android che registra le chiamate del turno che avvii, importa chat WhatsApp e SMS dei contatti scelti, registra sessioni dal vivo e produce un archivio verificabile con hash SHA-256. Oggi e' gratuita e open source.", "en": "Testimone is an Android app that records the calls of the shift you start, imports WhatsApp chats and SMS from selected contacts, records live sessions and produces a verifiable archive with SHA-256 hashes. It is currently free and open source." } },
+        { "h": { "it": "3. Nessuna consulenza legale", "en": "3. No legal advice" },
+          "p": { "it": "Testimone organizza prove, non fornisce consulenza legale e non garantisce che una registrazione sia ammessa in un procedimento. Le regole cambiano da Paese a Paese.", "en": "Testimone organises evidence; it does not provide legal advice and does not guarantee that a recording is admissible in any proceeding. Rules vary by country." } },
+        { "h": { "it": "4. Responsabilita' dell'utente", "en": "4. User responsibility" },
+          "p": { "it": "Registri solo conversazioni a cui partecipi e nel rispetto della legge applicabile (in molti Paesi serve il consenso di tutte le parti). Sei responsabile dei dati che importi e di come li conservi o condividi.", "en": "You record only conversations you take part in and in compliance with applicable law (many countries require all-party consent). You are responsible for the data you import and for how you store or share it." } },
+        { "h": { "it": "5. Licenza", "en": "5. License" },
+          "p": { "it": "Il codice e' distribuito con la licenza indicata nel repository GitHub. Il nome e il logo Testimone restano del progetto.", "en": "The code is distributed under the license stated in the GitHub repository. The Testimone name and logo remain the project's." } },
+        { "h": { "it": "6. Prezzi e piani futuri", "en": "6. Prices and future plans" },
+          "p": { "it": "Oggi l'app e' gratuita. In futuro potranno esistere piani a pagamento: chi ha gia' acquistato mantiene prezzo e durata fino alla scadenza; ogni nuovo prezzo si applica ai nuovi acquisti e ai rinnovi successivi, con preavviso.", "en": "The app is free today. Paid plans may be introduced in the future: existing purchasers keep their price and term until expiry; any new price applies to new purchases and later renewals, with prior notice." } },
+        { "h": { "it": "7. Recesso (consumatori UE)", "en": "7. Withdrawal (EU consumers)" },
+          "p": { "it": "Per i contenuti digitali il diritto di recesso di 14 giorni puo' essere esercitato prima dell'accesso; attivando subito il servizio ne chiedi l'esecuzione immediata e rinunci al recesso per la parte gia' erogata.", "en": "For digital content, the 14-day withdrawal right can be exercised before access; by starting the service immediately you request immediate performance and waive withdrawal for the part already provided." } },
+        { "h": { "it": "8. Disponibilita' e modifiche", "en": "8. Availability and changes" },
+          "p": { "it": "L'app puo' essere aggiornata o modificata. Le funzioni essenziali restano quelle descritte; una modifica sostanziale viene comunicata nel repository.", "en": "The app may be updated or changed. Essential features remain those described; material changes are announced in the repository." } },
+        { "h": { "it": "9. Limitazione di responsabilita'", "en": "9. Limitation of liability" },
+          "p": { "it": "Nei limiti di legge, il progetto non risponde di perdite di dati dovute a guasti del telefono, rimozione dell'app o mancata esportazione. Nessuna limitazione vale per dolo o colpa grave o per i diritti inderogabili dei consumatori.", "en": "To the extent permitted by law, the project is not liable for data loss caused by phone failures, app removal or failure to export. No limitation applies to wilful misconduct or gross negligence or to mandatory consumer rights." } },
+        { "h": { "it": "10. Legge applicabile", "en": "10. Governing law" },
+          "p": { "it": "Si applica la legge italiana; per i consumatori resta competente il giudice del luogo di residenza o domicilio.", "en": "Italian law applies; for consumers, the court of their residence or domicile remains competent." } },
+        { "h": { "it": "11. Contatti", "en": "11. Contact" },
+          "p": { "it": "Per informazioni: repository ufficiale github.com/UmbertoDiP/Testimone (Issues).", "en": "Information: official repository github.com/UmbertoDiP/Testimone (Issues)." } }
+      ]
+    },
+    "cookie": {
+      "title": { "it": "Cookie policy", "en": "Cookie policy" },
+      "sections": [
+        { "h": { "it": "1. Cosa sono", "en": "1. What they are" },
+          "p": { "it": "I cookie sono piccoli file salvati dal browser. Il localStorage e' uno spazio simile, usato per ricordare preferenze.", "en": "Cookies are small files stored by the browser. localStorage is a similar space used to remember preferences." } },
+        { "h": { "it": "2. Questo sito", "en": "2. This website" },
+          "p": { "it": "Il sito e' statico e non usa cookie di profilazione o pubblicitari. Salva solo nel localStorage il tema (chiaro/scuro) e la lingua: sono preferenze tecniche, non tracciano la persona.", "en": "The website is static and uses no profiling or advertising cookies. It stores only the theme (light/dark) and language in localStorage: these are technical preferences and do not track the person." } },
+        { "h": { "it": "3. Terze parti", "en": "3. Third parties" },
+          "p": { "it": "L'hosting e' Cloudflare e i download avvengono da GitHub: possono registrare log tecnici (ad esempio l'indirizzo IP) per sicurezza e disponibilita'. Non c'e' alcun pixel pubblicitario.", "en": "Hosting is by Cloudflare and downloads come from GitHub: they may keep technical logs (e.g. IP address) for security and availability. There is no advertising pixel." } },
+        { "h": { "it": "4. Come gestirli", "en": "4. How to manage them" },
+          "p": { "it": "Puoi cancellare localStorage e cookie dalle impostazioni del browser. Il sito continua a funzionare con il tema di sistema.", "en": "You can clear localStorage and cookies from your browser settings. The site keeps working with the system theme." } },
+        { "h": { "it": "5. Futuro", "en": "5. Future" },
+          "p": { "it": "Se in futuro saranno introdotte statistiche o annunci, saranno prima di tutto descritti qui e attivati solo con consenso ove richiesto.", "en": "If analytics or ads are introduced, they will first be described here and enabled only with consent where required." } }
+      ]
+    },
+    "eula": {
+      "title": { "it": "Licenza d'uso (EULA)", "en": "End user license agreement (EULA)" },
+      "sections": [
+        { "h": { "it": "1. Licenza", "en": "1. License" },
+          "p": { "it": "Ti e' concessa una licenza personale, non esclusiva e non trasferibile per installare e usare Testimone sul tuo dispositivo, secondo la licenza open source del repository.", "en": "You are granted a personal, non-exclusive, non-transferable license to install and use Testimone on your device, under the repository's open source license." } },
+        { "h": { "it": "2. Restrizioni", "en": "2. Restrictions" },
+          "p": { "it": "Non puoi usare l'app per registrare illegalmente, per molestare o per violare la riservatezza di terzi. Non puoi rimuovere gli avvisi legali.", "en": "You may not use the app to record unlawfully, to harass, or to violate others' privacy. You may not remove legal notices." } },
+        { "h": { "it": "3. Aggiornamenti", "en": "3. Updates" },
+          "p": { "it": "Gli aggiornamenti sono distribuiti dal repository (Obtainium o download manuale). Un aggiornamento puo' correggere difetti o cambiare funzioni.", "en": "Updates are distributed from the repository (Obtainium or manual download). An update may fix defects or change features." } },
+        { "h": { "it": "4. Dati e privacy", "en": "4. Data and privacy" },
+          "p": { "it": "I dati restano sul dispositivo; il cloud e' opzionale. Vale l'informativa privacy.", "en": "Data stays on the device; the cloud is optional. The privacy policy applies." } },
+        { "h": { "it": "5. Garanzia", "en": "5. Warranty" },
+          "p": { "it": "L'app e' fornita \"cosi' com'e'\", senza garanzie oltre a quelle inderogabili di legge.", "en": "The app is provided \"as is\", without warranties beyond mandatory law." } },
+        { "h": { "it": "6. Limitazione", "en": "6. Limitation" },
+          "p": { "it": "Nei limiti di legge non si risponde di danni indiretti o di perdita di dati non esportati.", "en": "To the extent permitted by law, no liability for indirect damages or loss of data not exported." } },
+        { "h": { "it": "7. Termine", "en": "7. Termination" },
+          "p": { "it": "La licenza termina se violi questi termini o se disinstalli l'app.", "en": "The license ends if you breach these terms or uninstall the app." } },
+        { "h": { "it": "8. Legge", "en": "8. Law" },
+          "p": { "it": "Si applica la legge italiana, con i diritti inderogabili dei consumatori.", "en": "Italian law applies, with mandatory consumer rights." } }
+      ]
+    }
+  }
+}
