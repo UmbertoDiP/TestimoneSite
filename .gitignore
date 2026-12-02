@@ -5,3 +5,7 @@ assets/audit-mobile.png
 
 # Cartella di staging del deploy
 _deploy/
+
+# Esiti dei test Playwright (rigenerati a ogni giro)
+test-results/
+playwright-report/
