@@ -28,9 +28,26 @@ test('lingue: 36 in elenco, solo italiano e inglese attive', async ({ page }) =>
   await expect(select.locator('option')).toHaveCount(36);
   await expect(select.locator('option:not([disabled])')).toHaveCount(2);
   await select.selectOption('en');
-  await expect(page.locator('h1')).toContainText('The record of your work calls');
+  await expect(page.locator('h1')).toContainText('The verifiable record of your work calls');
   await select.selectOption('it');
-  await expect(page.locator('h1')).toContainText('Il registro delle tue chiamate di lavoro');
+  await expect(page.locator('h1')).toContainText('Il registro verificabile delle tue chiamate di lavoro');
+});
+
+test('per chi: sezione con 4 pubblici raggiungibile dalla nav', async ({ page }) => {
+  await page.goto('/' + BUST());
+  const section = page.locator('#perchi');
+  await expect(section).toBeVisible();
+  await expect(section.locator('article.card')).toHaveCount(4);
+  await page.locator('nav.nav-links a[href="#perchi"]').click();
+  await expect(page).toHaveURL(/#perchi$/);
+});
+
+test('conversione: il portfolio è raggiungibile dalla pagina', async ({ page }) => {
+  await page.goto('/' + BUST());
+  const links = page.locator('a[href="https://umbertodipuorto.it"]');
+  expect(await links.count()).toBeGreaterThanOrEqual(2);
+  const target = await links.first().getAttribute('target');
+  expect(target).toBe('_blank');
 });
 
 test('menu mobile: apre, chiude toccando fuori e con Escape', async ({ browser }) => {
