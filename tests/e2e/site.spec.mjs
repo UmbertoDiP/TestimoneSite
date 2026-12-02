@@ -28,9 +28,9 @@ test('lingue: 36 in elenco, solo italiano e inglese attive', async ({ page }) =>
   await expect(select.locator('option')).toHaveCount(36);
   await expect(select.locator('option:not([disabled])')).toHaveCount(2);
   await select.selectOption('en');
-  await expect(page.locator('h1')).toContainText('Record your shift');
+  await expect(page.locator('h1')).toContainText('The record of your work calls');
   await select.selectOption('it');
-  await expect(page.locator('h1')).toContainText('Registra il turno');
+  await expect(page.locator('h1')).toContainText('Il registro delle tue chiamate di lavoro');
 });
 
 test('menu mobile: apre, chiude toccando fuori e con Escape', async ({ browser }) => {

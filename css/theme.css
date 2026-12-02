@@ -33,8 +33,8 @@
 .theme-toggle {
   display: inline-grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border-radius: 12px;
   border: 1px solid var(--line);
   background: transparent;
@@ -53,7 +53,7 @@
 .nav-actions { display: flex; align-items: center; gap: 10px; }
 .nav-toggle {
   display: none;
-  width: 40px; height: 40px;
+  width: 44px; height: 44px;
   border-radius: 12px;
   border: 1px solid var(--line);
   background: transparent;
@@ -84,7 +84,8 @@
 @media (max-width: 860px) {
   .nav-links { display: none; }
   .nav-toggle { display: inline-grid; place-items: center; }
-  .nav-cta { display: none; }
+  .nav-cta,
+  header.nav .nav-cta { display: none; }
   .nav-actions .lang,
   .nav-actions > .lang-select { display: none; }
   .nav-inner { gap: 8px; flex-wrap: nowrap; }
@@ -93,7 +94,7 @@
 }
 
 .lang-select {
-  height: 40px;
+  height: 44px;
   border-radius: 12px;
   border: 1px solid var(--line);
   background: transparent;

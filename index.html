@@ -3,15 +3,17 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Testimone — registra tutto, porta la prova</title>
-  <meta name="description" content="App Android gratuita e open source per registrare le chiamate del turno di lavoro con hash SHA-256, PIN e export ZIP/CSV." />
-  <meta property="og:title" content="Testimone — registra il turno, porta la prova" />
-  <meta property="og:description" content="Registrazione del turno su Android con doppio motore audio, PIN nel Keystore e hash forense SHA-256." />
+  <title>Testimone — il registro delle tue chiamate di lavoro</title>
+  <meta name="description" content="App Android gratuita e open source per tenere il registro delle chiamate di lavoro: audio, messaggi ed export verificabile, tutto sul telefono." />
+  <meta property="og:title" content="Testimone — il registro delle tue chiamate di lavoro" />
+  <meta property="og:description" content="Registra le chiamate del turno, ritrova la giornata e esporta quello che serve. Gratis, open source, senza account." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://shiftrecorder.pages.dev/assets/brand/og-cover.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Testimone: registra tutto, porta la prova." />
+  <meta property="og:image:alt" content="Testimone: il registro delle tue chiamate di lavoro." />
+  <link rel="canonical" href="https://shiftrecorder.pages.dev/" />
+  <meta property="og:url" content="https://shiftrecorder.pages.dev/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://shiftrecorder.pages.dev/assets/brand/og-cover.png" />
   <meta name="theme-color" content="#0B0F14" />
@@ -32,6 +34,21 @@
         document.documentElement.setAttribute('data-theme', t);
       } catch (e) {}
     })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Testimone",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Android",
+    "url": "https://shiftrecorder.pages.dev/",
+    "inLanguage": "it",
+    "description": "App Android gratuita e open source per tenere il registro delle chiamate di lavoro: audio, messaggi ed export verificabile, tutto sul telefono.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "license": "https://shiftrecorder.pages.dev/eula",
+    "isAccessibleForFree": true
+  }
   </script>
 </head>
 <body>
@@ -97,10 +114,10 @@
       <span class="badge"><span class="dot"></span>
         <span data-it="Gratis e open source su Android 12+" data-en="Free and open source on Android 12+">Gratis e open source su Android 12+</span>
       </span>
-      <h1 data-it="Registra il turno e tieni la prova sul telefono" data-en="Record your shift and keep the proof on your phone">Registra il turno e tieni la prova sul telefono</h1>
+      <h1 data-it="Il registro delle tue chiamate di lavoro" data-en="The record of your work calls">Il registro delle tue chiamate di lavoro</h1>
       <p class="lead"
-         data-it="Tieni traccia delle chiamate di lavoro con una prova verificabile su Android. Funziona subito con il microfono, oppure con Shizuku per catturare l'audio interno della chiamata e salva un codice SHA-256 su ogni file." data-en="Keep track of work calls with verifiable proof on Android. It works right away with the microphone, or with Shizuku to capture internal call audio, and saves a SHA-256 code on every file.">
-        Tieni traccia delle chiamate di lavoro con una prova verificabile su Android. Funziona subito con il microfono, oppure con Shizuku per catturare l'audio interno della chiamata e salva un codice SHA-256 su ogni file.
+         data-it="Testimone registra le chiamate del turno e le tiene sul telefono, in ordine giorno per giorno. A fine giornata esporti quello che serve: audio, messaggi e un codice che prova che i file non sono cambiati." data-en="Testimone records your shift calls and keeps them on your phone, organized day by day. At the end of the day you export what you need: audio, messages and a code that proves the files haven’t changed.">
+        Testimone registra le chiamate del turno e le tiene sul telefono, in ordine giorno per giorno. A fine giornata esporti quello che serve: audio, messaggi e un codice che prova che i file non sono cambiati.
       </p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/UmbertoDiP/Testimone/releases/latest"
@@ -122,15 +139,15 @@
     <div class="wrap">
       <ul>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M4 9h16M6 15h12"/></svg>
-          <span data-it="Due modalità audio" data-en="Two audio modes">Due modalità audio</span></li>
+          <span data-it="Registra anche a schermo spento" data-en="Records even with the screen off">Registra anche a schermo spento</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
-          <span data-it="Codice SHA-256 per file" data-en="SHA-256 code per file">Codice SHA-256 per file</span></li>
+          <span data-it="Codice di verifica per file" data-en="A verification code per file">Codice di verifica per file</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-          <span data-it="PIN protetto su Android" data-en="PIN protected on Android">PIN protetto su Android</span></li>
+          <span data-it="PIN per proteggere il turno" data-en="A PIN to protect the shift">PIN per proteggere il turno</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
           <span data-it="Esporta in ZIP, CSV e JSON" data-en="Export as ZIP, CSV and JSON">Esporta in ZIP, CSV e JSON</span></li>
         <li>
-          <span data-it="WhatsApp e SMS nel registro" data-en="WhatsApp and SMS in the log">WhatsApp e SMS nel registro</span>
+          <span data-it="WhatsApp e SMS nella stessa giornata" data-en="WhatsApp and SMS in the same day">WhatsApp e SMS nella stessa giornata</span>
           <span data-it="Registrazioni dal vivo" data-en="Live recordings">Registrazioni dal vivo</span></li>
       </ul>
     </div>
@@ -238,6 +255,36 @@
     </div>
   </section>
 
+  <section id="fascicoli">
+    <div class="wrap">
+      <p class="kicker" data-it="Fascicoli" data-en="Folders">Fascicoli</p>
+      <h2 data-it="Un fascicolo per ogni committente" data-en="One folder per client">Un fascicolo per ogni committente</h2>
+      <p class="section-lead"
+         data-it="Se lavori per più committenti, dai a ognuno un fascicolo con il suo colore: le chiamate e i messaggi dei suoi contatti finiscono lì e li ritrovi con un tocco. Quello che non hai ancora assegnato resta in &quot;Lavoro principale&quot;, così niente si perde."
+         data-en="If you work for more than one client, give each one a folder with its own colour: calls and messages from their contacts go there and you find them with one tap. What you haven’t assigned yet stays in &quot;Main job&quot;, so nothing is lost.">
+        Se lavori per più committenti, dai a ognuno un fascicolo con il suo colore: le chiamate e i messaggi dei suoi contatti finiscono lì e li ritrovi con un tocco. Quello che non hai ancora assegnato resta in "Lavoro principale", così niente si perde.
+      </p>
+      <div class="grid g4">
+        <article class="card">
+          <h3 data-it="Scegli il colore" data-en="Pick the colour">Scegli il colore</h3>
+          <p data-it="Ogni fascicolo ha un colore: lo riconosci a colpo d'occhio nel calendario e nell'archivio." data-en="Each folder has a colour: you recognise it at a glance in the calendar and in the archive.">Ogni fascicolo ha un colore: lo riconosci a colpo d'occhio nel calendario e nell'archivio.</p>
+        </article>
+        <article class="card">
+          <h3 data-it="Assegna i contatti" data-en="Assign contacts">Assegna i contatti</h3>
+          <p data-it="Dal dettaglio del contatto scegli il fascicolo. Un contatto sta in un fascicolo solo, senza doppioni." data-en="From the contact detail pick the folder. A contact lives in one folder only, with no duplicates.">Dal dettaglio del contatto scegli il fascicolo. Un contatto sta in un fascicolo solo, senza doppioni.</p>
+        </article>
+        <article class="card">
+          <h3 data-it="Filtra la giornata" data-en="Filter the day">Filtra la giornata</h3>
+          <p data-it="Nel calendario premi il fascicolo e vedi solo le sue voci. Gli altri restano salvati e non vengono toccati." data-en="In the calendar tap the folder and see only its entries. The others stay saved and untouched.">Nel calendario premi il fascicolo e vedi solo le sue voci. Gli altri restano salvati e non vengono toccati.</p>
+        </article>
+        <article class="card">
+          <h3 data-it="Archivia senza cancellare" data-en="Archive without deleting">Archivia senza cancellare</h3>
+          <p data-it="A lavoro finito archivia il fascicolo: esce dall'elenco ma le voci e i contatti restano dove sono." data-en="When the job is done, archive the folder: it leaves the list but entries and contacts stay where they are.">A lavoro finito archivia il fascicolo: esce dall'elenco ma le voci e i contatti restano dove sono.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="messaggi">
     <div class="wrap">
       <p class="kicker" data-it="Messaggi" data-en="Messages">Messaggi</p>
@@ -310,32 +357,32 @@
     <div class="wrap grid g2" style="align-items:start">
       <div>
         <p class="kicker" data-it="Come funziona" data-en="How it works">Come funziona</p>
-        <h2 data-it="Configura il turno in tre passaggi e torna al lavoro" data-en="Set up your shift in three steps and get back to work">Configura il turno in tre passaggi e torna al lavoro</h2>
+        <h2 data-it="Come si usa, in tre passi" data-en="How to use it, in three steps">Come si usa, in tre passi</h2>
         <div class="steps">
           <div class="step">
             <div class="n">1</div>
             <div>
-              <h3 data-it="Imposta il PIN e avvia il turno" data-en="Set your PIN and start the shift">Imposta il PIN e avvia il turno</h3>
-              <p data-it="Attiva il turno con il tuo PIN salvato nell'area sicura di Android. L'app resta attiva in primo piano durante il turno senza richiedere un account." data-en="Start your shift with a PIN stored in Android's secure area. The app stays active in the foreground during your shift with no account required.">
-                Attiva il turno con il tuo PIN salvato nell'area sicura di Android. L'app resta attiva in primo piano durante il turno senza richiedere un account.
+              <h3 data-it="Installa e scegli il PIN" data-en="Install and choose your PIN">Installa e scegli il PIN</h3>
+              <p data-it="Scarica l'APK, apri Testimone e imposta un PIN di 4-8 cifre. Serve a te per avviare e fermare il turno: non blocca i file e puoi cambiarlo quando vuoi." data-en="Download the APK, open Testimone and set a 4-8 digit PIN. It is yours, to start and stop the shift: it doesn’t lock your files and you can change it anytime.">
+                Scarica l'APK, apri Testimone e imposta un PIN di 4-8 cifre. Serve a te per avviare e fermare il turno: non blocca i file e puoi cambiarlo quando vuoi.
               </p>
             </div>
           </div>
           <div class="step">
             <div class="n">2</div>
             <div>
-              <h3 data-it="Scegli chi registrare" data-en="Choose who to record">Scegli chi registrare</h3>
-              <p data-it="Seleziona i contatti da WhatsApp o dalla rubrica oppure aggiungi un numero a mano. Puoi includere anche i numeri sconosciuti che non hai salvato." data-en="Select contacts from WhatsApp or your address book, or enter a number manually. You can also include unknown callers not saved in your contacts.">
-                Seleziona i contatti da WhatsApp o dalla rubrica oppure aggiungi un numero a mano. Puoi includere anche i numeri sconosciuti che non hai salvato.
+              <h3 data-it="Avvia il turno e lavora" data-en="Start the shift and get to work">Avvia il turno e lavora</h3>
+              <p data-it="Premi Turno e scegli i contatti da registrare. L'app resta attiva anche a schermo spento e mette ogni chiamata, chat e sessione dal vivo nella giornata giusta." data-en="Tap Shift and pick the contacts to record. The app keeps working with the screen off and files every call, chat and live session under the right day.">
+                Premi Turno e scegli i contatti da registrare. L'app resta attiva anche a schermo spento e mette ogni chiamata, chat e sessione dal vivo nella giornata giusta.
               </p>
             </div>
           </div>
           <div class="step">
             <div class="n">3</div>
             <div>
-              <h3 data-it="Esporta e conserva l'hash" data-en="Export and keep the hash">Esporta e conserva l'hash</h3>
-              <p data-it="A fine turno esporta il file ZIP con le registrazioni e l'elenco degli SHA-256. Ogni file conserva il proprio codice di verifica anche dopo l'esportazione." data-en="At the end of your shift, export the ZIP file with your recordings and the list of SHA-256 codes. Every file keeps its verification code after export.">
-                A fine turno esporta il file ZIP con le registrazioni e l'elenco degli SHA-256. Ogni file conserva il proprio codice di verifica anche dopo l'esportazione.
+              <h3 data-it="Esporta quando ti serve" data-en="Export when you need it">Esporta quando ti serve</h3>
+              <p data-it="Dal calendario scegli giorno, settimana, mese o un intervallo e scarichi uno ZIP con audio, messaggi e l'elenco dei codici di verifica. Nessuna cancellazione automatica." data-en="From the calendar pick a day, week, month or a custom range and download a ZIP with audio, messages and the list of verification codes. Nothing is deleted automatically.">
+                Dal calendario scegli giorno, settimana, mese o un intervallo e scarichi uno ZIP con audio, messaggi e l'elenco dei codici di verifica. Nessuna cancellazione automatica.
               </p>
             </div>
           </div>
@@ -457,6 +504,12 @@
         <summary data-it="È legale registrare le chiamate?" data-en="Is call recording legal?">È legale registrare le chiamate?</summary>
         <p data-it="Le regole cambiano in base al Paese e spesso richiedono il consenso dei partecipanti. Testimone non applica aggiramenti o mascheramenti: controlla sempre la normativa del tuo Paese prima di registrare." data-en="Rules vary by country and often require consent from participants. Testimone uses no bypasses or hiding features, so check the laws in your country before recording.">
           Le regole cambiano in base al Paese e spesso richiedono il consenso dei partecipanti. Testimone non applica aggiramenti o mascheramenti: controlla sempre la normativa del tuo Paese prima di registrare.
+        </p>
+      </details>
+      <details>
+        <summary data-it="Cosa succede se dimentico il PIN?" data-en="What happens if I forget the PIN?">Cosa succede se dimentico il PIN?</summary>
+        <p data-it="Puoi reimpostarlo senza perdere niente: il PIN protegge l'accesso al turno, non cifra i file. Dopo la reimpostazione l'archivio torna consultabile e le registrazioni restano dove sono." data-en="You can reset it without losing anything: the PIN protects access to the shift, it doesn’t encrypt your files. After the reset the archive is available again and recordings stay where they are.">
+          Puoi reimpostarlo senza perdere niente: il PIN protegge l'accesso al turno, non cifra i file. Dopo la reimpostazione l'archivio torna consultabile e le registrazioni restano dove sono.
         </p>
       </details>
       <details>
