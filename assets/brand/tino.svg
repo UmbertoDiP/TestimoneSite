@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Tino, il testimone">
+  <defs>
+    <linearGradient id="cape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6AA9FF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#3DDC97" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="mic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3DDC97"/>
+      <stop offset="1" stop-color="#2BB98A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- mantello -->
+  <path d="M58 116c8-10 20-16 42-16s34 6 42 16l14 58c-18 6-38 9-56 9s-38-3-56-9z" fill="url(#cape)"/>
+  <!-- piedi -->
+  <ellipse cx="82" cy="176" rx="12" ry="7" fill="#0B0F14" opacity="0.55"/>
+  <ellipse cx="118" cy="176" rx="12" ry="7" fill="#0B0F14" opacity="0.55"/>
+
+  <!-- corpo-microfono -->
+  <rect x="66" y="34" width="68" height="88" rx="34" fill="url(#mic)"/>
+  <rect x="76" y="46" width="48" height="6" rx="3" fill="#0B0F14" opacity="0.18"/>
+  <rect x="76" y="58" width="48" height="6" rx="3" fill="#0B0F14" opacity="0.18"/>
+  <rect x="76" y="70" width="48" height="6" rx="3" fill="#0B0F14" opacity="0.18"/>
+
+  <!-- occhi -->
+  <circle cx="86" cy="86" r="9" fill="#FFFFFF"/>
+  <circle cx="114" cy="86" r="9" fill="#FFFFFF"/>
+  <circle cx="88" cy="88" r="4.5" fill="#0B0F14"/>
+  <circle cx="116" cy="88" r="4.5" fill="#0B0F14"/>
+  <!-- sopracciglia -->
+  <path d="M78 74c4-3 10-4 14-2" stroke="#0B0F14" stroke-width="3" stroke-linecap="round" opacity="0.55" fill="none"/>
+  <path d="M108 72c4-2 10-1 14 2" stroke="#0B0F14" stroke-width="3" stroke-linecap="round" opacity="0.55" fill="none"/>
+  <!-- sorriso -->
+  <path d="M92 102c4 4 12 4 16 0" stroke="#0B0F14" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.65"/>
+
+  <!-- scudo con spunta -->
+  <path d="M150 118l22 8v20c0 14-10 24-22 29-12-5-22-15-22-29v-20z" fill="#0B0F14" stroke="#3DDC97" stroke-width="4"/>
+  <path d="M140 143l7 7 13-14" stroke="#3DDC97" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
