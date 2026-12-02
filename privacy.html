@@ -68,7 +68,7 @@
 
         <section>
           <h2 data-it="3. Cloud opzionale" data-en="3. Optional cloud">3. Cloud opzionale</h2>
-          <p data-it="Se attivi il cloud: account Google (identificativo ed email mascherata), backup cifrati sul server. La chiave di cifratura resta sul tuo telefono: il fornitore conserva solo ciphertext e non puo' leggere i contenuti." data-en="If you enable the cloud: a Google account (identifier and masked email) and encrypted backups on the server. The encryption key stays on your phone: the provider stores only ciphertext and cannot read the content.">Se attivi il cloud: account Google (identificativo ed email mascherata), backup cifrati sul server. La chiave di cifratura resta sul tuo telefono: il fornitore conserva solo ciphertext e non puo' leggere i contenuti.</p>
+          <p data-it="Se attivi il cloud: account Google (identificativo ed email mascherata), backup cifrati sul server. La chiave per riaprire i backup si ricava solo dal codice di recupero che conservi tu (PBKDF2-HMAC-SHA256, 600.000 iterazioni): il fornitore conserva solo ciphertext e non puo' leggere i contenuti." data-en="If you enable the cloud: a Google account (identifier and masked email) and encrypted backups on the server. The key to reopen the backups is derived only from the recovery code you keep (PBKDF2-HMAC-SHA256, 600,000 iterations): the provider stores only ciphertext and cannot read the content.">Se attivi il cloud: account Google (identificativo ed email mascherata), backup cifrati sul server. La chiave per riaprire i backup si ricava solo dal codice di recupero che conservi tu (PBKDF2-HMAC-SHA256, 600.000 iterazioni): il fornitore conserva solo ciphertext e non puo' leggere i contenuti.</p>
         </section>
 
         <section>
@@ -103,7 +103,7 @@
 
         <section>
           <h2 data-it="10. Sicurezza" data-en="10. Security">10. Sicurezza</h2>
-          <p data-it="Cifratura AES-GCM a blocchi, chiave protetta con Argon2id, hash SHA-256 su ogni file esportato, PIN nel Keystore. Nessun sistema e' infallibile: conserva una copia dei file che ti servono." data-en="Chunked AES-GCM encryption, key protected with Argon2id, SHA-256 hash on every exported file, PIN in the Keystore. No system is infallible: keep a copy of the files you need.">Cifratura AES-GCM a blocchi, chiave protetta con Argon2id, hash SHA-256 su ogni file esportato, PIN nel Keystore. Nessun sistema e' infallibile: conserva una copia dei file che ti servono.</p>
+          <p data-it="Cifratura AES-GCM a blocchi, chiave del backup derivata dal codice di recupero con PBKDF2-HMAC-SHA256 (600.000 iterazioni), hash SHA-256 su ogni file esportato, PIN nel Keystore. Nessun sistema e' infallibile: conserva una copia dei file che ti servono." data-en="Chunked AES-GCM encryption, backup key derived from the recovery code with PBKDF2-HMAC-SHA256 (600,000 iterations), SHA-256 hash on every exported file, PIN in the Keystore. No system is infallible: keep a copy of the files you need.">Cifratura AES-GCM a blocchi, chiave del backup derivata dal codice di recupero con PBKDF2-HMAC-SHA256 (600.000 iterazioni), hash SHA-256 su ogni file esportato, PIN nel Keystore. Nessun sistema e' infallibile: conserva una copia dei file che ti servono.</p>
         </section>
 
         <section>
